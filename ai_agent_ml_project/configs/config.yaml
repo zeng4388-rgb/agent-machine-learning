@@ -1,0 +1,55 @@
+# AI Agent + ML 项目配置
+project:
+  name: "AI-Agent-ML-Platform"
+  version: "1.0.0"
+  description: "基于大模型Agent的自动化机器学习平台"
+
+# LLM 配置 (支持 OpenAI, 本地模型等)
+llm:
+  provider: "openai"  # 可选: openai, local, azure
+  model: "gpt-4o"
+  temperature: 0.3
+  max_tokens: 4096
+  api_key: "${OPENAI_API_KEY}"
+  base_url: null  # 自定义API地址
+
+# Agent 配置
+agent:
+  max_iterations: 10
+  verbose: true
+  allow_delegation: false
+  memory_enabled: true
+
+# 机器学习配置
+ml:
+  random_state: 42
+  test_size: 0.2
+  cv_folds: 5
+
+  # 支持的模型
+  models:
+    classification:
+      - "random_forest"
+      - "xgboost"
+      - "lightgbm"
+      - "logistic_regression"
+      - "svm"
+    regression:
+      - "random_forest"
+      - "xgboost"
+      - "lightgbm"
+      - "ridge"
+      - "elastic_net"
+
+  # 自动特征工程
+  feature_engineering:
+    enabled: true
+    max_polynomial_degree: 2
+    encoding_methods: ["onehot", "target", "ordinal"]
+    scaling_methods: ["standard", "minmax", "robust"]
+
+# 日志配置
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/agent_ml.log"

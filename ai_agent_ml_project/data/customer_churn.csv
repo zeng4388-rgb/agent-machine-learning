@@ -1,0 +1,1001 @@
+customer_id,age,gender,tenure,monthly_charges,total_charges,contract_type,payment_method,internet_service,tech_support,online_security,churn
+1,56,Male,6,94.23,4173.71,One year,Electronic check,Fiber optic,No,Yes,No
+2,69,Male,8,,3760.02,Two year,Mailed check,No,No,Yes,Yes
+3,46,Female,47,81.5,458.69,One year,Electronic check,No,Yes,No,Yes
+4,32,Male,71,88.79,2391.23,Month-to-month,Bank transfer,No,Yes,No,Yes
+5,60,Male,58,57.53,7454.98,Two year,Electronic check,DSL,Yes,Yes,No
+6,25,Female,38,73.87,3195.41,Month-to-month,Credit card,DSL,No,No,No
+7,78,Male,17,72.42,4418.93,One year,Bank transfer,Fiber optic,,Yes,No
+8,38,Male,58,104.8,4302.97,One year,Credit card,Fiber optic,No,No,No
+9,56,Male,16,104.0,4764.41,One year,Bank transfer,Fiber optic,No,Yes,Yes
+10,75,Male,13,103.27,584.51,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes
+11,36,Male,30,21.1,2961.19,One year,Credit card,DSL,,Yes,No
+12,40,Female,23,94.95,5812.71,Month-to-month,Electronic check,Fiber optic,No,No,Yes
+13,28,Male,59,95.87,1684.43,Two year,Mailed check,Fiber optic,Yes,No,No
+14,28,Male,44,87.84,1708.27,One year,Electronic check,No,Yes,No,No
+15,41,Male,2,95.63,179.72,One year,Bank transfer,Fiber optic,,No,No
+16,70,Male,36,104.2,3556.11,One year,Bank transfer,Fiber optic,No,No,Yes
+17,53,Male,42,67.03,7073.6,Two year,Electronic check,Fiber optic,No,No,No
+18,57,Female,39,70.21,510.02,One year,Electronic check,DSL,No,No,Yes
+19,41,Male,54,32.47,1609.84,Month-to-month,Mailed check,No,No,Yes,No
+20,20,Female,38,58.54,2549.67,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes
+21,39,Female,14,84.34,5880.63,One year,Credit card,Fiber optic,No,No,Yes
+22,70,Male,3,98.04,5161.02,One year,Credit card,No,No,No,No
+23,19,Male,24,41.72,3385.96,Two year,Electronic check,Fiber optic,,Yes,No
+24,41,Male,12,33.78,6096.64,Two year,Credit card,DSL,Yes,Yes,No
+25,61,Male,32,86.3,4916.08,Two year,Electronic check,Fiber optic,No,No,Yes
+26,47,Female,15,20.19,7178.72,One year,Mailed check,DSL,No,Yes,Yes
+27,55,Male,41,37.84,6562.41,Two year,Credit card,DSL,,Yes,No
+28,19,Male,65,22.91,2097.23,Two year,Credit card,Fiber optic,Yes,No,No
+29,77,Male,54,36.69,2244.36,Month-to-month,Electronic check,No,No,No,No
+30,38,Male,41,38.13,1090.32,Two year,Credit card,DSL,,No,Yes
+31,50,Male,33,58.77,2762.02,Month-to-month,Bank transfer,No,No,Yes,No
+32,29,Male,29,60.23,7996.4,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes
+33,75,Female,12,107.43,3305.43,Two year,Mailed check,DSL,Yes,No,No
+34,39,Female,12,71.01,1841.86,Month-to-month,Credit card,Fiber optic,Yes,Yes,No
+35,78,Male,17,92.34,6123.61,One year,Credit card,No,Yes,No,Yes
+36,61,Male,31,30.41,4385.52,One year,Bank transfer,Fiber optic,No,Yes,No
+37,42,Male,38,42.54,1281.85,Two year,Bank transfer,Fiber optic,No,Yes,No
+38,66,Female,45,90.29,3107.45,One year,Credit card,DSL,Yes,Yes,Yes
+39,44,Male,28,25.28,3374.31,Month-to-month,Credit card,Fiber optic,Yes,Yes,No
+40,76,Female,61,68.66,6055.25,One year,Bank transfer,Fiber optic,No,Yes,No
+41,59,Male,61,79.94,263.3,Two year,Electronic check,Fiber optic,No,Yes,No
+42,45,Male,56,80.21,2225.26,Two year,Bank transfer,DSL,Yes,No,No
+43,77,Male,15,22.29,4189.01,Month-to-month,Electronic check,No,Yes,No,Yes
+44,33,Male,55,52.21,2223.89,Two year,Mailed check,No,Yes,No,Yes
+45,32,Female,9,83.65,5064.63,One year,Mailed check,Fiber optic,Yes,Yes,No
+46,79,Female,29,,3906.75,Two year,Bank transfer,DSL,No,No,No
+47,79,Male,24,89.54,2957.51,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes
+48,64,Male,4,94.59,7598.75,Two year,Bank transfer,No,Yes,No,Yes
+49,79,Female,64,118.2,5094.06,One year,Bank transfer,DSL,No,Yes,No
+50,68,Female,48,40.98,1126.54,Month-to-month,Electronic check,No,No,No,Yes
+51,61,Female,2,102.51,4524.72,One year,Bank transfer,No,No,Yes,No
+52,72,Female,44,72.03,6267.78,Month-to-month,Mailed check,DSL,No,No,No
+53,69,Male,13,57.35,5697.07,Two year,Credit card,DSL,No,Yes,No
+54,74,Female,29,32.24,1459.5,Month-to-month,Credit card,Fiber optic,Yes,No,Yes
+55,20,Male,67,93.55,7782.12,Month-to-month,Bank transfer,Fiber optic,Yes,Yes,Yes
+56,54,Female,17,43.59,3645.63,Two year,Electronic check,No,Yes,No,No
+57,68,Female,61,57.14,1356.3,One year,Electronic check,DSL,No,No,No
+58,24,Female,36,26.25,1523.55,Two year,Mailed check,DSL,Yes,No,No
+59,38,Female,24,100.14,876.06,Month-to-month,Electronic check,Fiber optic,No,Yes,Yes
+60,26,Female,47,96.66,6447.79,Two year,Electronic check,No,Yes,Yes,No
+61,56,Male,64,93.36,1064.04,Month-to-month,Mailed check,No,Yes,Yes,No
+62,35,Male,52,49.94,1088.49,Two year,Bank transfer,Fiber optic,No,Yes,No
+63,21,Female,14,37.35,6818.73,Two year,Credit card,DSL,No,Yes,No
+64,42,Female,48,83.76,2822.37,One year,Mailed check,Fiber optic,Yes,No,No
+65,77,Male,67,69.62,343.78,Month-to-month,Bank transfer,Fiber optic,,Yes,No
+66,31,Female,11,37.83,509.97,One year,Mailed check,Fiber optic,Yes,No,Yes
+67,67,Female,58,88.59,1223.15,Month-to-month,Bank transfer,Fiber optic,Yes,No,No
+68,75,Male,36,119.11,1785.81,Two year,Mailed check,DSL,Yes,Yes,Yes
+69,26,Female,60,94.72,5354.65,Month-to-month,Bank transfer,Fiber optic,No,No,Yes
+70,43,Female,42,94.0,1342.88,One year,Mailed check,DSL,No,Yes,No
+71,70,Male,69,115.03,1039.11,One year,Bank transfer,Fiber optic,No,Yes,No
+72,19,Male,38,40.29,6141.28,One year,Mailed check,No,No,Yes,No
+73,37,Male,55,76.55,5401.34,Month-to-month,Credit card,DSL,Yes,No,No
+74,45,Female,62,117.96,3539.06,One year,Credit card,No,Yes,Yes,No
+75,64,Male,45,36.53,4439.55,One year,Electronic check,Fiber optic,No,Yes,No
+76,77,Male,10,90.03,2564.67,One year,Bank transfer,Fiber optic,Yes,Yes,No
+77,24,Male,61,78.58,3911.75,Two year,Mailed check,Fiber optic,No,No,Yes
+78,61,Male,24,78.65,4102.71,Two year,Bank transfer,DSL,Yes,Yes,No
+79,78,Male,70,89.77,3159.17,Month-to-month,Credit card,No,Yes,No,Yes
+80,25,Male,51,112.96,7261.92,Month-to-month,Bank transfer,DSL,Yes,No,Yes
+81,64,Female,3,98.26,226.89,One year,Mailed check,DSL,No,Yes,Yes
+82,52,Female,58,25.61,6279.15,Two year,Bank transfer,Fiber optic,No,No,No
+83,31,Male,71,105.27,1082.62,One year,Mailed check,No,No,No,No
+84,34,Male,19,,6400.62,One year,Credit card,Fiber optic,No,Yes,No
+85,53,Male,62,57.69,4965.7,Two year,Credit card,DSL,Yes,Yes,No
+86,67,Female,53,66.17,6761.9,Two year,Credit card,Fiber optic,Yes,Yes,No
+87,57,Female,56,68.09,870.36,Two year,Electronic check,No,Yes,No,Yes
+88,21,Female,40,63.52,4515.95,Month-to-month,Credit card,Fiber optic,Yes,Yes,Yes
+89,19,Female,2,113.74,4058.59,Month-to-month,Bank transfer,No,No,No,Yes
+90,79,Female,5,90.6,5678.93,One year,Electronic check,No,Yes,No,Yes
+91,23,Female,4,83.12,4320.9,Month-to-month,Credit card,Fiber optic,Yes,No,Yes
+92,71,Female,4,24.98,4371.8,Two year,Bank transfer,DSL,Yes,No,No
+93,59,Female,53,110.39,3493.81,Two year,Bank transfer,Fiber optic,No,No,Yes
+94,21,Female,46,110.94,2539.79,Month-to-month,Bank transfer,DSL,No,Yes,No
+95,71,Male,48,98.02,3909.89,One year,Mailed check,DSL,No,Yes,No
+96,46,Male,8,20.7,1036.09,One year,Electronic check,Fiber optic,Yes,No,Yes
+97,35,Male,19,25.73,7695.96,Month-to-month,Bank transfer,DSL,No,No,Yes
+98,43,Male,60,42.52,5743.85,One year,Mailed check,DSL,Yes,Yes,Yes
+99,61,Female,34,33.13,7624.49,One year,Credit card,Fiber optic,Yes,Yes,No
+100,51,Female,49,59.88,1891.15,One year,Bank transfer,Fiber optic,Yes,No,Yes
+101,27,Male,61,112.26,7046.79,Two year,Mailed check,Fiber optic,No,No,Yes
+102,79,Female,16,67.21,6489.44,Two year,Bank transfer,DSL,No,Yes,Yes
+103,53,Male,2,21.34,5449.5,Month-to-month,Electronic check,No,Yes,Yes,No
+104,31,Female,31,48.27,5037.73,Two year,Electronic check,DSL,Yes,No,Yes
+105,48,Male,12,24.46,2600.74,One year,Credit card,No,No,Yes,No
+106,65,Female,67,23.63,6549.65,Two year,Bank transfer,Fiber optic,No,Yes,No
+107,32,Female,13,47.57,4061.97,Month-to-month,Mailed check,No,No,No,Yes
+108,25,Male,10,47.56,660.04,Two year,Credit card,Fiber optic,Yes,No,No
+109,31,Female,55,98.71,2571.62,One year,Bank transfer,Fiber optic,Yes,No,Yes
+110,40,Male,66,117.48,7488.85,One year,Credit card,No,Yes,Yes,No
+111,77,Male,28,57.12,6820.37,Month-to-month,Mailed check,Fiber optic,No,No,No
+112,74,Male,8,62.89,7857.06,Two year,Credit card,No,No,Yes,No
+113,79,Male,66,104.48,5061.15,Two year,Credit card,Fiber optic,No,No,No
+114,57,Female,24,46.81,2055.33,Two year,Credit card,DSL,Yes,No,Yes
+115,38,Female,41,35.64,1386.24,One year,Bank transfer,DSL,Yes,Yes,No
+116,33,Female,8,105.31,1576.62,Month-to-month,Mailed check,Fiber optic,No,Yes,Yes
+117,62,Male,39,24.65,256.39,Two year,Electronic check,Fiber optic,Yes,No,No
+118,35,Female,24,,3186.39,One year,Bank transfer,No,No,No,Yes
+119,64,Male,4,76.2,1612.28,One year,Electronic check,DSL,Yes,Yes,No
+120,70,Female,10,54.59,3352.08,One year,Electronic check,No,No,No,Yes
+121,41,Female,58,51.52,7486.46,Two year,Bank transfer,Fiber optic,Yes,Yes,No
+122,43,Female,37,97.19,3501.27,Two year,Bank transfer,Fiber optic,Yes,Yes,No
+123,42,Male,71,28.64,7036.08,Two year,Mailed check,No,No,No,Yes
+124,77,Female,4,43.68,4883.49,Two year,Mailed check,Fiber optic,No,Yes,No
+125,77,Female,47,93.24,2052.34,Two year,Credit card,DSL,No,Yes,No
+126,77,Male,17,74.83,2911.25,Two year,Electronic check,No,No,Yes,Yes
+127,62,Female,69,32.8,762.96,Two year,Mailed check,DSL,No,No,No
+128,58,Male,36,108.21,2734.35,Two year,Credit card,DSL,Yes,Yes,No
+129,46,Female,59,59.34,5452.57,Two year,Mailed check,DSL,No,No,No
+130,32,Male,47,102.79,669.68,One year,Bank transfer,No,No,No,Yes
+131,62,Male,27,98.77,1722.67,Two year,Mailed check,Fiber optic,No,No,No
+132,18,Female,68,82.44,3113.38,Month-to-month,Electronic check,DSL,Yes,Yes,Yes
+133,42,Male,39,69.45,7858.19,One year,Mailed check,DSL,No,Yes,No
+134,24,Male,44,117.96,6300.41,Two year,Electronic check,DSL,No,No,Yes
+135,26,Male,61,34.5,5894.55,Month-to-month,Bank transfer,Fiber optic,No,No,Yes
+136,41,Male,57,92.52,1017.91,Two year,Electronic check,Fiber optic,Yes,Yes,No
+137,18,Male,66,39.12,6269.87,Month-to-month,Mailed check,No,Yes,No,Yes
+138,61,Male,55,53.83,6303.62,Month-to-month,Credit card,Fiber optic,No,No,No
+139,25,Female,39,50.87,4848.71,Month-to-month,Bank transfer,No,Yes,Yes,Yes
+140,41,Male,39,114.7,7923.86,Month-to-month,Mailed check,No,No,No,Yes
+141,28,Male,32,116.74,2669.51,One year,Bank transfer,No,Yes,Yes,No
+142,68,Female,5,38.3,7536.05,One year,Bank transfer,No,No,Yes,Yes
+143,34,Female,18,22.2,7326.38,Month-to-month,Mailed check,No,Yes,No,Yes
+144,25,Female,39,92.0,190.7,Two year,Mailed check,DSL,No,Yes,No
+145,52,Female,58,61.8,3655.92,Month-to-month,Credit card,Fiber optic,No,Yes,No
+146,52,Female,58,28.88,7819.12,One year,Bank transfer,DSL,Yes,Yes,No
+147,50,Female,47,88.38,914.66,Two year,Bank transfer,No,No,No,No
+148,76,Female,40,74.51,4427.5,One year,Mailed check,Fiber optic,No,No,No
+149,22,Male,12,118.05,7833.76,One year,Electronic check,DSL,No,No,No
+150,59,Male,44,42.74,4488.41,Two year,Mailed check,DSL,No,Yes,No
+151,56,Female,52,60.4,1599.54,Month-to-month,Bank transfer,No,Yes,Yes,No
+152,75,Male,41,74.25,4699.25,Month-to-month,Mailed check,DSL,No,No,No
+153,58,Male,62,99.17,1715.08,Month-to-month,Credit card,DSL,Yes,No,Yes
+154,45,Male,26,74.88,4205.66,Month-to-month,Electronic check,DSL,Yes,Yes,Yes
+155,24,Female,37,81.29,684.93,Two year,Mailed check,DSL,Yes,No,No
+156,26,Female,59,42.61,4883.31,Two year,Credit card,DSL,Yes,No,No
+157,25,Male,6,104.69,4182.64,Two year,Bank transfer,No,No,No,Yes
+158,29,Female,4,62.86,5947.27,One year,Mailed check,No,No,No,No
+159,51,Male,44,34.1,5082.53,Two year,Bank transfer,DSL,Yes,No,No
+160,50,Male,57,86.42,4441.89,Month-to-month,Credit card,No,No,Yes,Yes
+161,65,Male,30,41.61,5549.25,One year,Bank transfer,No,Yes,No,No
+162,72,Male,22,29.76,1237.14,Month-to-month,Credit card,Fiber optic,No,No,Yes
+163,40,Female,41,106.2,4803.34,Month-to-month,Credit card,DSL,No,Yes,Yes
+164,79,Female,9,66.02,1459.67,Two year,Credit card,No,No,Yes,Yes
+165,41,Female,31,94.93,7411.63,Two year,Mailed check,No,Yes,Yes,No
+166,54,Male,52,49.06,639.84,Month-to-month,Bank transfer,DSL,Yes,Yes,Yes
+167,52,Female,29,98.7,3499.96,Month-to-month,Bank transfer,Fiber optic,No,No,Yes
+168,61,Male,38,31.19,5596.8,One year,Electronic check,DSL,Yes,No,Yes
+169,57,Female,30,55.6,3718.38,Two year,Electronic check,Fiber optic,Yes,No,No
+170,39,Male,1,117.81,827.55,One year,Electronic check,DSL,No,No,Yes
+171,44,Male,11,99.4,4471.69,One year,Electronic check,DSL,Yes,Yes,No
+172,52,Male,38,69.73,5168.89,One year,Bank transfer,DSL,No,Yes,No
+173,18,Female,65,53.98,5659.96,Month-to-month,Credit card,DSL,No,No,No
+174,52,Female,12,107.21,3048.75,One year,Credit card,Fiber optic,No,No,Yes
+175,54,Female,45,74.48,4552.91,One year,Mailed check,Fiber optic,Yes,No,No
+176,64,Female,26,95.84,3660.42,Month-to-month,Credit card,No,No,No,Yes
+177,31,Male,16,95.41,5409.24,Two year,Bank transfer,DSL,No,Yes,No
+178,20,Female,59,21.79,4710.1,Two year,Bank transfer,Fiber optic,Yes,No,Yes
+179,18,Female,63,32.63,4253.47,One year,Bank transfer,Fiber optic,Yes,Yes,No
+180,22,Male,34,85.96,2071.24,Month-to-month,Mailed check,Fiber optic,Yes,Yes,No
+181,43,Male,69,36.16,115.95,Two year,Electronic check,DSL,Yes,Yes,No
+182,72,Male,29,45.55,1475.25,One year,Credit card,No,No,Yes,Yes
+183,31,Female,70,114.66,1024.82,One year,Bank transfer,Fiber optic,Yes,No,No
+184,56,Male,62,76.02,3647.77,Month-to-month,Bank transfer,DSL,Yes,No,Yes
+185,44,Male,27,95.07,4936.84,One year,Electronic check,Fiber optic,Yes,No,Yes
+186,26,Male,59,75.8,1783.37,Two year,Bank transfer,Fiber optic,Yes,No,No
+187,32,Female,36,75.25,7518.55,Month-to-month,Credit card,No,No,Yes,No
+188,32,Male,21,29.42,152.79,Two year,Mailed check,Fiber optic,Yes,Yes,No
+189,43,Female,67,54.37,6201.18,Two year,Bank transfer,Fiber optic,No,Yes,No
+190,59,Female,19,48.24,5039.12,Two year,Credit card,DSL,Yes,No,Yes
+191,77,Male,67,59.07,3051.08,One year,Bank transfer,DSL,No,Yes,No
+192,30,Male,63,99.83,498.86,One year,Electronic check,No,No,Yes,No
+193,68,Female,16,57.19,5057.14,Two year,Bank transfer,DSL,Yes,Yes,Yes
+194,49,Male,11,65.17,3146.35,Two year,Bank transfer,DSL,No,Yes,Yes
+195,56,Male,21,59.74,7496.51,Month-to-month,Mailed check,No,Yes,No,No
+196,66,Female,16,29.34,4381.72,Month-to-month,Electronic check,Fiber optic,No,Yes,No
+197,69,Female,9,64.11,7523.25,One year,Electronic check,No,No,Yes,No
+198,78,Male,64,39.56,1841.82,One year,Mailed check,DSL,No,No,No
+199,49,Female,21,38.67,5833.23,Month-to-month,Bank transfer,No,,No,No
+200,21,Male,49,29.4,4976.27,Two year,Credit card,Fiber optic,No,No,Yes
+201,47,Male,13,55.67,5941.33,One year,Electronic check,No,Yes,Yes,Yes
+202,54,Male,63,95.75,1795.88,Two year,Electronic check,DSL,No,Yes,No
+203,40,Female,46,47.64,5353.46,Month-to-month,Bank transfer,DSL,No,Yes,Yes
+204,56,Male,28,51.23,4034.52,One year,Bank transfer,No,No,Yes,Yes
+205,62,Male,35,84.27,5968.32,One year,Electronic check,Fiber optic,No,No,Yes
+206,32,Male,51,39.58,2683.65,Month-to-month,Bank transfer,No,No,Yes,Yes
+207,60,Female,6,109.7,7131.45,One year,Credit card,Fiber optic,No,Yes,No
+208,46,Female,28,72.02,765.98,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes
+209,53,Female,10,,6476.8,One year,Credit card,No,Yes,No,Yes
+210,30,Female,32,75.78,6904.43,Month-to-month,Credit card,Fiber optic,Yes,No,Yes
+211,49,Female,5,36.6,6556.29,One year,Bank transfer,DSL,No,Yes,Yes
+212,24,Male,31,81.35,4150.54,Two year,Credit card,No,Yes,Yes,No
+213,76,Female,50,56.31,3563.24,Two year,Bank transfer,Fiber optic,No,Yes,No
+214,68,Female,57,109.72,7970.47,Two year,Mailed check,DSL,Yes,Yes,No
+215,39,Female,25,36.89,1910.46,One year,Bank transfer,No,Yes,Yes,No
+216,45,Male,45,70.71,4420.32,One year,Credit card,DSL,No,No,No
+217,19,Female,28,79.81,5398.34,Two year,Mailed check,DSL,No,No,No
+218,59,Female,3,23.34,5636.85,Two year,Bank transfer,DSL,Yes,Yes,No
+219,62,Male,12,56.37,1711.79,Month-to-month,Credit card,Fiber optic,Yes,Yes,Yes
+220,79,Female,38,,5266.55,Month-to-month,Electronic check,No,Yes,Yes,Yes
+221,74,Male,14,102.04,6565.12,Month-to-month,Electronic check,No,Yes,Yes,Yes
+222,70,Male,28,51.32,495.15,Two year,Bank transfer,Fiber optic,No,Yes,No
+223,23,Male,28,99.86,7301.02,Two year,Bank transfer,No,Yes,No,No
+224,45,Male,31,116.78,333.08,Two year,Electronic check,DSL,No,No,No
+225,45,Male,1,105.69,2912.17,Month-to-month,Credit card,No,No,No,Yes
+226,61,Female,46,31.76,224.92,One year,Credit card,Fiber optic,Yes,Yes,No
+227,61,Male,21,93.97,709.45,Two year,Credit card,DSL,No,Yes,No
+228,37,Male,26,51.97,7298.23,One year,Bank transfer,Fiber optic,Yes,No,No
+229,47,Female,66,118.84,2903.4,One year,Mailed check,DSL,No,No,Yes
+230,79,Male,55,68.54,3455.7,One year,Mailed check,DSL,No,Yes,No
+231,28,Female,20,32.24,1801.22,Month-to-month,Mailed check,No,Yes,No,No
+232,75,Female,46,92.52,4817.06,One year,Mailed check,DSL,No,No,Yes
+233,72,Female,58,52.3,4798.95,Two year,Mailed check,Fiber optic,No,Yes,No
+234,45,Male,5,119.71,3040.38,Month-to-month,Bank transfer,No,Yes,No,Yes
+235,42,Male,18,117.98,2730.98,Two year,Bank transfer,Fiber optic,No,No,Yes
+236,56,Male,56,85.61,7091.22,Two year,Mailed check,DSL,No,No,No
+237,79,Female,68,32.98,3127.95,Month-to-month,Bank transfer,Fiber optic,,Yes,No
+238,50,Male,2,88.69,3998.66,Two year,Bank transfer,Fiber optic,Yes,No,No
+239,18,Male,0,29.3,2338.11,Two year,Mailed check,DSL,No,No,No
+240,74,Male,57,22.94,6315.48,Month-to-month,Credit card,No,No,No,Yes
+241,44,Female,37,102.3,3239.84,Two year,Bank transfer,Fiber optic,No,Yes,No
+242,79,Female,14,40.98,4157.53,One year,Credit card,DSL,Yes,Yes,Yes
+243,74,Male,33,57.9,2101.52,Two year,Bank transfer,No,No,No,Yes
+244,69,Male,60,117.35,7902.51,One year,Bank transfer,No,No,Yes,Yes
+245,30,Male,34,53.68,2402.82,Two year,Mailed check,No,No,No,No
+246,58,Male,63,49.65,6188.87,Month-to-month,Bank transfer,Fiber optic,No,Yes,Yes
+247,20,Female,24,111.82,3477.22,Month-to-month,Electronic check,Fiber optic,No,Yes,No
+248,56,Female,23,31.07,1729.12,Two year,Electronic check,Fiber optic,No,No,Yes
+249,23,Female,11,95.96,6417.78,Month-to-month,Mailed check,No,Yes,No,Yes
+250,25,Female,17,118.81,2735.49,Two year,Credit card,Fiber optic,Yes,No,No
+251,44,Male,14,110.13,6935.03,Month-to-month,Credit card,DSL,No,Yes,Yes
+252,26,Male,26,85.17,7330.53,One year,Credit card,Fiber optic,No,No,No
+253,79,Male,71,51.41,6892.61,Two year,Electronic check,Fiber optic,Yes,Yes,No
+254,54,Female,59,45.43,376.56,One year,Credit card,No,Yes,Yes,No
+255,50,Male,45,101.93,6320.25,One year,Credit card,Fiber optic,Yes,No,No
+256,68,Female,16,107.98,3349.58,Two year,Mailed check,DSL,No,Yes,No
+257,59,Female,52,72.54,7002.41,One year,Credit card,No,No,No,No
+258,61,Male,7,44.43,5139.84,Two year,Electronic check,DSL,No,Yes,Yes
+259,41,Male,26,31.29,6685.78,One year,Electronic check,No,No,No,No
+260,32,Male,45,28.72,4045.51,Two year,Electronic check,No,Yes,Yes,No
+261,76,Female,49,91.91,4326.7,Two year,Mailed check,Fiber optic,,Yes,No
+262,71,Male,70,62.01,1240.66,Month-to-month,Mailed check,DSL,Yes,No,Yes
+263,49,Female,2,110.54,6293.5,Two year,Bank transfer,No,Yes,Yes,No
+264,49,Male,63,93.97,3413.18,Two year,Credit card,Fiber optic,No,No,No
+265,41,Female,43,39.13,4050.63,One year,Mailed check,No,No,Yes,No
+266,58,Female,52,81.38,6302.27,Two year,Electronic check,No,Yes,Yes,Yes
+267,69,Male,23,63.55,4830.88,Month-to-month,Electronic check,No,Yes,Yes,Yes
+268,66,Female,59,77.72,1688.68,One year,Mailed check,No,Yes,No,Yes
+269,79,Female,2,93.81,4762.84,One year,Mailed check,No,Yes,No,No
+270,66,Male,19,100.62,3320.3,Month-to-month,Mailed check,No,Yes,No,No
+271,75,Female,45,104.37,3809.25,One year,Bank transfer,Fiber optic,No,No,Yes
+272,69,Male,14,45.4,323.66,One year,Electronic check,No,No,No,No
+273,29,Female,24,23.11,1759.23,One year,Bank transfer,DSL,Yes,Yes,No
+274,79,Male,70,93.93,2320.2,One year,Bank transfer,Fiber optic,Yes,Yes,No
+275,56,Male,16,30.63,5732.38,Month-to-month,Credit card,DSL,,No,Yes
+276,19,Female,8,51.49,190.79,Month-to-month,Electronic check,No,No,Yes,Yes
+277,20,Female,37,20.38,3329.34,One year,Electronic check,DSL,No,Yes,No
+278,66,Female,47,88.17,7399.81,One year,Mailed check,No,No,Yes,No
+279,54,Female,59,36.71,983.86,Month-to-month,Mailed check,No,Yes,Yes,Yes
+280,66,Female,62,85.53,4179.75,Month-to-month,Credit card,Fiber optic,No,No,Yes
+281,73,Male,1,119.17,6313.53,Month-to-month,Bank transfer,Fiber optic,Yes,Yes,No
+282,34,Female,71,27.27,7546.0,One year,Mailed check,No,No,No,No
+283,76,Male,10,27.71,5999.54,One year,Mailed check,Fiber optic,No,No,No
+284,66,Male,63,54.04,5792.47,Two year,Electronic check,DSL,No,Yes,Yes
+285,19,Female,71,106.64,6629.26,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes
+286,19,Male,20,41.55,3624.99,One year,Mailed check,Fiber optic,Yes,Yes,No
+287,45,Male,17,56.04,6466.17,Month-to-month,Electronic check,DSL,No,Yes,No
+288,71,Male,63,26.85,162.92,One year,Credit card,Fiber optic,Yes,Yes,No
+289,40,Male,37,96.32,7404.03,Month-to-month,Mailed check,No,Yes,No,No
+290,54,Female,31,60.83,3602.12,One year,Electronic check,DSL,Yes,No,No
+291,49,Male,10,95.92,4471.7,Two year,Credit card,No,Yes,No,No
+292,50,Female,44,110.36,2113.57,Two year,Electronic check,DSL,Yes,Yes,No
+293,18,Female,32,43.28,5965.99,Month-to-month,Electronic check,No,Yes,Yes,No
+294,36,Male,40,100.74,705.42,One year,Electronic check,No,Yes,Yes,Yes
+295,79,Female,7,25.91,6993.82,One year,Mailed check,Fiber optic,No,No,No
+296,19,Female,10,109.88,6642.12,Month-to-month,Bank transfer,No,Yes,Yes,Yes
+297,70,Female,50,85.08,1806.87,One year,Electronic check,Fiber optic,Yes,Yes,Yes
+298,61,Male,40,107.42,6493.66,Month-to-month,Credit card,DSL,No,No,Yes
+299,43,Female,16,20.02,6312.23,One year,Mailed check,No,No,No,Yes
+300,49,Female,45,36.91,5094.51,Month-to-month,Mailed check,No,No,No,Yes
+301,23,Female,31,58.98,3050.81,One year,Credit card,DSL,No,Yes,No
+302,49,Male,53,57.95,2244.84,Month-to-month,Electronic check,DSL,Yes,Yes,Yes
+303,72,Female,19,42.67,1931.09,One year,Bank transfer,No,No,Yes,Yes
+304,21,Male,32,58.16,2617.01,Two year,Electronic check,DSL,No,No,Yes
+305,72,Male,39,32.88,7238.11,One year,Credit card,Fiber optic,Yes,No,No
+306,28,Male,31,61.28,713.36,Month-to-month,Mailed check,DSL,Yes,No,No
+307,73,Male,1,100.24,6648.08,Two year,Bank transfer,DSL,Yes,No,Yes
+308,76,Male,32,67.91,2856.23,One year,Mailed check,No,No,Yes,No
+309,34,Male,29,,4220.64,Two year,Credit card,Fiber optic,Yes,Yes,No
+310,55,Female,32,62.14,6376.44,One year,Electronic check,DSL,No,Yes,No
+311,41,Male,25,22.72,7086.57,Two year,Bank transfer,Fiber optic,Yes,Yes,No
+312,22,Female,21,116.62,2823.77,Month-to-month,Mailed check,Fiber optic,Yes,Yes,No
+313,69,Female,65,32.75,3748.56,One year,Mailed check,Fiber optic,No,Yes,No
+314,51,Male,37,90.77,3374.68,One year,Mailed check,No,Yes,Yes,No
+315,23,Female,45,,204.68,Month-to-month,Electronic check,DSL,Yes,Yes,No
+316,39,Female,14,102.6,2437.95,Two year,Bank transfer,No,Yes,No,Yes
+317,28,Female,43,89.93,3727.59,Month-to-month,Electronic check,DSL,Yes,No,No
+318,65,Female,48,103.95,3347.64,Month-to-month,Electronic check,DSL,Yes,Yes,Yes
+319,33,Male,60,118.18,5803.24,Two year,Electronic check,No,No,No,Yes
+320,50,Female,66,82.13,3139.95,Month-to-month,Credit card,Fiber optic,No,Yes,Yes
+321,26,Male,5,75.92,3966.07,One year,Credit card,Fiber optic,Yes,Yes,No
+322,77,Female,8,82.82,3493.91,One year,Credit card,DSL,No,No,Yes
+323,76,Female,5,73.27,5950.95,One year,Bank transfer,No,No,Yes,No
+324,23,Male,31,83.51,6917.48,Month-to-month,Electronic check,Fiber optic,No,Yes,No
+325,33,Female,40,64.98,4301.92,One year,Electronic check,Fiber optic,Yes,Yes,No
+326,46,Female,7,41.84,6336.51,One year,Credit card,DSL,Yes,Yes,No
+327,20,Female,71,32.02,2444.61,One year,Electronic check,DSL,Yes,Yes,Yes
+328,37,Male,49,26.83,4376.82,One year,Electronic check,No,No,Yes,Yes
+329,77,Female,61,46.33,2827.32,One year,Mailed check,DSL,No,Yes,No
+330,76,Male,61,24.61,3372.19,One year,Electronic check,Fiber optic,Yes,No,No
+331,53,Female,6,76.72,5886.07,Month-to-month,Mailed check,Fiber optic,Yes,No,No
+332,36,Male,3,48.38,7065.13,One year,Electronic check,Fiber optic,No,Yes,Yes
+333,43,Male,5,102.45,1059.81,One year,Bank transfer,Fiber optic,No,No,Yes
+334,20,Female,57,27.42,5113.65,Two year,Credit card,No,Yes,Yes,No
+335,36,Female,21,42.64,4698.94,Month-to-month,Mailed check,No,No,Yes,No
+336,37,Male,25,93.02,1035.48,Month-to-month,Credit card,DSL,No,Yes,No
+337,49,Male,2,79.88,1773.97,Month-to-month,Mailed check,DSL,No,Yes,Yes
+338,24,Female,40,26.45,2556.92,Month-to-month,Mailed check,DSL,No,No,Yes
+339,69,Male,59,107.72,1418.76,One year,Mailed check,No,No,No,No
+340,58,Female,13,107.73,2025.46,One year,Bank transfer,Fiber optic,No,No,No
+341,50,Female,11,53.04,2214.05,Two year,Electronic check,DSL,No,No,Yes
+342,57,Female,11,54.04,2751.82,Two year,Mailed check,Fiber optic,Yes,Yes,No
+343,56,Female,12,118.9,6020.18,Month-to-month,Bank transfer,DSL,Yes,No,Yes
+344,35,Male,24,82.62,4618.11,Two year,Mailed check,DSL,No,Yes,No
+345,57,Female,44,73.13,7891.35,Two year,Electronic check,DSL,No,Yes,No
+346,18,Male,18,103.82,3376.41,Month-to-month,Mailed check,DSL,No,No,Yes
+347,28,Female,54,48.53,6055.53,Month-to-month,Bank transfer,DSL,Yes,Yes,No
+348,45,Male,44,62.92,6984.6,Two year,Electronic check,Fiber optic,Yes,No,No
+349,74,Female,7,46.78,5463.93,One year,Bank transfer,DSL,No,No,Yes
+350,42,Male,52,98.92,3353.73,Two year,Electronic check,Fiber optic,Yes,No,No
+351,67,Male,54,77.33,6053.4,Two year,Electronic check,No,No,No,No
+352,40,Female,31,85.88,1708.97,One year,Credit card,DSL,No,No,No
+353,48,Female,50,45.23,2687.66,One year,Credit card,Fiber optic,No,Yes,Yes
+354,47,Female,43,42.02,4418.81,Month-to-month,Credit card,No,No,No,Yes
+355,59,Female,69,68.84,4645.73,Month-to-month,Electronic check,No,No,No,No
+356,52,Male,17,93.76,274.92,Two year,Mailed check,No,No,Yes,No
+357,24,Female,21,72.52,7566.4,One year,Bank transfer,Fiber optic,No,No,Yes
+358,77,Male,36,23.26,5603.36,Month-to-month,Bank transfer,DSL,Yes,No,Yes
+359,33,Male,55,106.86,4016.06,Two year,Bank transfer,DSL,No,Yes,No
+360,43,Female,58,26.47,7471.71,One year,Credit card,Fiber optic,Yes,Yes,No
+361,65,Male,2,115.58,3568.85,Two year,Electronic check,DSL,No,No,Yes
+362,74,Male,27,22.51,7845.44,Month-to-month,Credit card,Fiber optic,No,Yes,No
+363,69,Male,34,89.45,4147.05,Month-to-month,Mailed check,DSL,Yes,No,Yes
+364,77,Male,60,28.22,1002.86,One year,Electronic check,No,Yes,Yes,No
+365,66,Female,53,111.07,6141.93,Two year,Bank transfer,DSL,No,No,No
+366,19,Female,62,66.44,5463.29,One year,Credit card,Fiber optic,Yes,No,No
+367,18,Female,6,33.75,6206.6,Month-to-month,Credit card,Fiber optic,No,No,Yes
+368,65,Female,48,54.08,7616.39,Month-to-month,Mailed check,No,No,Yes,No
+369,79,Male,30,36.48,6234.27,Two year,Mailed check,Fiber optic,,No,No
+370,29,Male,57,37.06,4929.56,Two year,Credit card,DSL,Yes,Yes,Yes
+371,22,Female,60,114.81,6872.74,Two year,Mailed check,DSL,Yes,No,No
+372,54,Female,23,64.52,5418.65,One year,Bank transfer,No,Yes,No,No
+373,49,Female,19,98.88,3324.14,Two year,Mailed check,Fiber optic,No,No,No
+374,76,Male,36,83.96,7096.4,Two year,Mailed check,No,Yes,No,No
+375,72,Female,3,87.64,1853.01,Month-to-month,Credit card,DSL,Yes,No,Yes
+376,26,Female,19,33.17,5745.67,Month-to-month,Credit card,No,Yes,Yes,No
+377,58,Female,59,43.42,7064.35,Two year,Electronic check,Fiber optic,Yes,Yes,Yes
+378,52,Male,23,98.68,5877.4,Two year,Electronic check,No,Yes,Yes,No
+379,36,Male,49,117.08,5608.48,Month-to-month,Credit card,Fiber optic,No,No,Yes
+380,65,Male,48,46.27,6045.84,Two year,Mailed check,Fiber optic,No,No,Yes
+381,33,Male,50,47.16,3773.94,One year,Mailed check,DSL,Yes,Yes,No
+382,20,Male,35,67.29,7005.95,One year,Electronic check,DSL,Yes,No,Yes
+383,37,Male,65,118.38,1707.15,One year,Electronic check,DSL,,No,Yes
+384,41,Male,33,46.9,1106.35,Two year,Electronic check,Fiber optic,Yes,No,No
+385,71,Male,35,60.7,2355.52,Month-to-month,Bank transfer,No,No,Yes,No
+386,73,Female,5,109.15,4299.46,Two year,Bank transfer,Fiber optic,No,Yes,No
+387,50,Female,38,20.29,4133.44,Two year,Electronic check,DSL,Yes,Yes,No
+388,41,Male,41,23.98,6582.73,Month-to-month,Mailed check,DSL,No,Yes,Yes
+389,69,Male,57,80.41,3296.09,Month-to-month,Electronic check,No,Yes,Yes,No
+390,28,Female,11,110.74,3926.32,Month-to-month,Bank transfer,DSL,Yes,No,Yes
+391,66,Male,2,43.89,205.6,One year,Mailed check,DSL,No,No,No
+392,25,Male,17,66.96,3336.94,Two year,Bank transfer,DSL,No,No,No
+393,53,Male,39,65.05,5217.42,Month-to-month,Mailed check,No,Yes,No,Yes
+394,55,Female,20,67.3,222.52,Two year,Bank transfer,Fiber optic,No,Yes,No
+395,57,Female,14,82.25,2318.97,One year,Mailed check,DSL,Yes,Yes,No
+396,37,Female,25,66.97,1742.86,One year,Mailed check,No,No,No,No
+397,79,Female,7,64.75,431.68,Month-to-month,Mailed check,DSL,No,Yes,Yes
+398,52,Female,41,67.43,3886.15,Month-to-month,Mailed check,No,Yes,No,No
+399,65,Male,43,79.09,1535.61,Two year,Credit card,DSL,Yes,No,No
+400,79,Female,13,73.7,5970.34,Month-to-month,Bank transfer,No,Yes,No,No
+401,42,Male,1,105.41,6798.63,Two year,Bank transfer,DSL,No,No,No
+402,52,Male,36,24.95,4410.12,Month-to-month,Credit card,Fiber optic,Yes,Yes,No
+403,42,Female,68,103.33,7855.49,Two year,Mailed check,DSL,Yes,No,Yes
+404,46,Female,37,104.39,3658.78,Two year,Mailed check,No,No,Yes,No
+405,35,Male,40,48.49,4155.61,Two year,Bank transfer,DSL,No,No,No
+406,63,Male,61,66.29,7914.82,Two year,Credit card,Fiber optic,Yes,No,No
+407,35,Male,59,63.85,1929.23,One year,Mailed check,DSL,Yes,No,No
+408,19,Female,13,,7546.11,Two year,Mailed check,No,Yes,No,No
+409,71,Female,1,59.68,438.42,Month-to-month,Mailed check,No,Yes,Yes,Yes
+410,52,Female,69,24.44,3626.46,One year,Electronic check,Fiber optic,No,No,Yes
+411,33,Female,16,47.78,653.03,One year,Credit card,No,No,Yes,Yes
+412,78,Female,27,,5860.95,Two year,Mailed check,DSL,Yes,No,No
+413,58,Male,65,48.46,4906.43,One year,Electronic check,DSL,Yes,No,No
+414,53,Female,34,101.82,5682.41,Two year,Credit card,DSL,Yes,No,Yes
+415,50,Male,4,73.16,3058.4,Month-to-month,Mailed check,No,No,Yes,Yes
+416,21,Male,64,107.99,3018.91,Two year,Bank transfer,DSL,Yes,No,Yes
+417,50,Male,39,77.48,458.02,One year,Electronic check,DSL,Yes,No,No
+418,31,Female,55,22.97,2864.57,Month-to-month,Electronic check,DSL,No,No,No
+419,38,Female,35,87.54,7441.38,Two year,Mailed check,Fiber optic,No,No,Yes
+420,65,Female,44,24.49,3095.89,Month-to-month,Mailed check,No,Yes,No,Yes
+421,37,Male,22,65.06,6667.8,Month-to-month,Electronic check,No,Yes,Yes,No
+422,73,Male,46,112.94,6754.37,One year,Bank transfer,No,No,Yes,No
+423,25,Male,30,36.52,3048.61,Month-to-month,Bank transfer,Fiber optic,Yes,No,Yes
+424,24,Male,10,58.99,5092.71,One year,Credit card,No,Yes,No,No
+425,20,Male,9,92.99,853.44,Month-to-month,Mailed check,Fiber optic,No,Yes,Yes
+426,34,Male,66,108.23,919.06,Two year,Bank transfer,Fiber optic,No,No,No
+427,50,Female,13,87.09,484.4,Month-to-month,Credit card,No,No,Yes,No
+428,65,Female,9,45.82,4690.02,Two year,Bank transfer,DSL,Yes,No,No
+429,29,Female,0,87.46,3465.96,Two year,Mailed check,DSL,No,No,Yes
+430,76,Female,4,49.67,4429.46,Month-to-month,Credit card,No,No,Yes,Yes
+431,68,Male,19,91.84,4216.48,Two year,Credit card,No,Yes,No,No
+432,39,Male,7,115.4,2866.6,Month-to-month,Credit card,Fiber optic,Yes,Yes,Yes
+433,72,Female,42,92.14,5452.04,Month-to-month,Bank transfer,No,No,Yes,Yes
+434,39,Male,0,106.29,6092.16,Two year,Mailed check,Fiber optic,No,Yes,Yes
+435,63,Female,56,20.21,215.56,Two year,Credit card,No,Yes,No,No
+436,47,Female,63,91.76,1737.21,One year,Electronic check,DSL,Yes,Yes,No
+437,55,Female,27,102.96,5734.56,Two year,Mailed check,DSL,No,Yes,No
+438,55,Male,36,24.06,3154.3,One year,Electronic check,No,No,No,Yes
+439,62,Female,46,107.16,5333.62,Two year,Electronic check,Fiber optic,Yes,No,No
+440,68,Female,36,45.67,2841.01,Month-to-month,Credit card,DSL,No,No,No
+441,71,Female,48,86.53,3186.97,Two year,Credit card,Fiber optic,Yes,No,No
+442,25,Male,43,100.04,1353.56,Month-to-month,Bank transfer,No,No,No,No
+443,44,Male,55,86.27,2140.03,Month-to-month,Bank transfer,No,Yes,No,Yes
+444,44,Female,27,29.23,4882.75,Month-to-month,Bank transfer,DSL,Yes,Yes,No
+445,51,Male,5,79.63,3521.99,One year,Mailed check,No,No,No,Yes
+446,38,Male,60,,6216.99,Two year,Bank transfer,DSL,No,Yes,No
+447,47,Male,19,110.03,6835.42,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes
+448,50,Male,1,60.42,4379.01,Month-to-month,Bank transfer,DSL,No,Yes,No
+449,45,Male,36,52.11,6090.31,One year,Credit card,DSL,No,Yes,No
+450,64,Male,19,94.99,2524.55,Two year,Bank transfer,Fiber optic,No,No,Yes
+451,50,Male,25,61.27,3378.27,Two year,Mailed check,DSL,Yes,No,Yes
+452,22,Male,28,84.61,5730.94,One year,Mailed check,DSL,No,Yes,No
+453,77,Male,0,84.65,3151.07,One year,Electronic check,No,No,No,No
+454,78,Male,34,108.8,4749.19,Two year,Mailed check,Fiber optic,Yes,No,No
+455,65,Female,69,79.87,1564.44,One year,Bank transfer,DSL,No,Yes,No
+456,36,Female,58,70.22,4838.19,Two year,Credit card,Fiber optic,No,Yes,Yes
+457,21,Male,68,33.89,6905.96,Two year,Mailed check,Fiber optic,Yes,Yes,No
+458,52,Female,32,31.57,6962.25,Month-to-month,Electronic check,DSL,Yes,No,Yes
+459,66,Female,50,35.43,5822.32,Month-to-month,Bank transfer,No,No,No,Yes
+460,34,Male,11,37.18,5991.45,Two year,Electronic check,Fiber optic,No,No,Yes
+461,61,Male,19,83.79,4507.63,Two year,Mailed check,DSL,Yes,No,Yes
+462,45,Male,52,94.1,4718.88,Two year,Mailed check,Fiber optic,Yes,Yes,No
+463,47,Female,42,73.0,1155.84,Two year,Electronic check,No,No,No,No
+464,46,Female,49,102.9,3606.49,Two year,Bank transfer,No,No,Yes,No
+465,63,Male,28,119.13,3661.13,Two year,Mailed check,No,,No,No
+466,70,Male,56,102.0,7672.13,One year,Credit card,DSL,Yes,No,No
+467,23,Male,38,89.49,3505.59,Two year,Mailed check,DSL,No,Yes,No
+468,52,Female,55,73.25,4439.81,One year,Bank transfer,No,Yes,No,No
+469,77,Female,42,64.89,4312.69,One year,Mailed check,DSL,Yes,No,No
+470,58,Female,49,28.44,5130.42,Two year,Electronic check,No,Yes,Yes,Yes
+471,54,Female,22,59.94,6011.04,Two year,Mailed check,DSL,No,No,No
+472,41,Male,43,111.01,1877.83,One year,Mailed check,No,No,Yes,Yes
+473,46,Male,37,100.8,4276.92,One year,Bank transfer,Fiber optic,No,Yes,Yes
+474,66,Male,22,41.61,6624.75,Two year,Electronic check,No,Yes,Yes,Yes
+475,63,Male,44,66.66,3758.61,Two year,Bank transfer,No,No,Yes,Yes
+476,70,Female,51,101.67,2299.81,One year,Mailed check,DSL,Yes,No,No
+477,48,Female,49,26.74,5272.2,One year,Credit card,DSL,Yes,No,No
+478,52,Male,7,58.74,6607.76,One year,Mailed check,DSL,Yes,No,No
+479,77,Male,0,105.18,598.81,Month-to-month,Bank transfer,DSL,Yes,Yes,Yes
+480,50,Female,7,60.39,6236.64,One year,Credit card,DSL,Yes,No,Yes
+481,69,Male,28,27.76,6591.02,Month-to-month,Bank transfer,DSL,Yes,No,Yes
+482,78,Female,4,74.25,3746.03,Two year,Bank transfer,Fiber optic,No,No,Yes
+483,38,Male,46,106.17,7868.11,Two year,Electronic check,No,Yes,No,No
+484,49,Male,33,79.03,6315.0,One year,Credit card,No,No,Yes,Yes
+485,40,Male,64,42.63,6211.93,Two year,Mailed check,No,Yes,Yes,No
+486,50,Male,54,58.42,6007.92,Two year,Bank transfer,Fiber optic,No,No,No
+487,20,Male,42,65.01,1289.8,Two year,Mailed check,No,No,Yes,No
+488,35,Male,29,77.93,1816.12,Two year,Electronic check,Fiber optic,No,No,Yes
+489,42,Male,16,95.94,3765.52,Month-to-month,Electronic check,Fiber optic,No,No,Yes
+490,59,Female,25,29.89,2185.63,Month-to-month,Credit card,Fiber optic,Yes,No,Yes
+491,48,Female,7,108.97,3380.4,One year,Electronic check,No,Yes,Yes,No
+492,71,Female,46,21.23,7118.87,One year,Electronic check,Fiber optic,Yes,No,Yes
+493,75,Female,71,57.01,6612.18,One year,Mailed check,No,Yes,Yes,No
+494,20,Female,45,22.74,5077.32,Two year,Electronic check,No,No,Yes,Yes
+495,57,Male,67,59.3,6879.15,Two year,Electronic check,DSL,No,No,Yes
+496,63,Male,32,72.58,6291.8,Month-to-month,Bank transfer,DSL,No,Yes,No
+497,41,Female,0,71.17,3488.98,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes
+498,67,Male,18,36.56,1688.41,One year,Bank transfer,Fiber optic,No,No,No
+499,49,Female,30,84.57,4162.19,Month-to-month,Electronic check,No,Yes,Yes,Yes
+500,64,Female,13,24.48,5916.21,Month-to-month,Electronic check,Fiber optic,No,Yes,Yes
+501,39,Male,52,96.19,3547.71,Month-to-month,Credit card,Fiber optic,No,No,No
+502,40,Male,47,114.66,5367.5,Month-to-month,Credit card,No,No,No,Yes
+503,19,Male,68,53.98,845.19,Month-to-month,Bank transfer,Fiber optic,No,Yes,Yes
+504,44,Female,61,71.72,6009.24,One year,Electronic check,Fiber optic,No,No,Yes
+505,59,Male,65,57.89,6520.44,One year,Mailed check,No,Yes,No,No
+506,19,Female,63,20.67,5684.02,Month-to-month,Credit card,No,,Yes,Yes
+507,43,Female,69,58.59,7741.38,One year,Mailed check,DSL,Yes,Yes,No
+508,34,Female,62,99.17,6630.55,Two year,Credit card,No,Yes,No,No
+509,57,Male,32,,7234.44,Month-to-month,Credit card,DSL,Yes,Yes,No
+510,50,Male,40,30.13,7475.21,Two year,Electronic check,Fiber optic,Yes,No,No
+511,26,Female,47,104.71,6430.65,One year,Credit card,No,Yes,No,No
+512,60,Male,12,73.11,5426.64,One year,Mailed check,No,Yes,Yes,No
+513,71,Male,30,104.17,145.18,Two year,Credit card,No,Yes,Yes,No
+514,65,Male,67,78.02,3780.02,One year,Bank transfer,Fiber optic,Yes,No,Yes
+515,56,Female,3,75.97,4612.18,Month-to-month,Electronic check,DSL,No,No,Yes
+516,46,Female,18,30.53,2501.84,Two year,Electronic check,Fiber optic,No,No,No
+517,59,Male,69,36.74,2613.03,Month-to-month,Bank transfer,Fiber optic,Yes,No,Yes
+518,72,Female,12,117.2,7693.16,Two year,Bank transfer,No,Yes,Yes,No
+519,43,Male,22,42.85,7144.52,One year,Bank transfer,DSL,Yes,No,No
+520,52,Male,0,117.75,6808.51,Two year,Credit card,Fiber optic,No,Yes,Yes
+521,67,Male,53,73.19,3307.49,Two year,Electronic check,No,No,Yes,Yes
+522,42,Male,70,33.58,208.22,Month-to-month,Bank transfer,Fiber optic,Yes,No,No
+523,41,Female,14,29.93,733.76,One year,Credit card,Fiber optic,Yes,Yes,No
+524,30,Female,64,40.89,2566.35,Month-to-month,Bank transfer,No,No,Yes,Yes
+525,77,Female,70,112.56,224.37,One year,Mailed check,No,No,No,Yes
+526,75,Male,14,61.42,235.48,Month-to-month,Mailed check,DSL,Yes,Yes,No
+527,24,Male,20,59.54,7341.17,Two year,Electronic check,Fiber optic,Yes,Yes,No
+528,74,Male,18,51.32,5678.65,Month-to-month,Credit card,No,Yes,No,Yes
+529,53,Female,59,34.71,2540.75,One year,Mailed check,No,Yes,No,No
+530,62,Male,32,68.79,1147.89,One year,Mailed check,DSL,No,No,No
+531,37,Female,48,33.0,4141.92,Two year,Credit card,DSL,No,No,No
+532,18,Female,34,103.55,142.23,One year,Bank transfer,No,Yes,No,Yes
+533,25,Female,43,57.04,7513.47,Month-to-month,Credit card,DSL,Yes,No,Yes
+534,63,Female,10,57.48,3377.04,Two year,Bank transfer,No,Yes,No,Yes
+535,33,Female,71,67.4,3278.45,One year,Mailed check,Fiber optic,No,Yes,No
+536,31,Female,65,64.41,3185.69,One year,Mailed check,DSL,Yes,Yes,No
+537,29,Male,45,119.49,647.69,Month-to-month,Mailed check,Fiber optic,Yes,No,No
+538,68,Male,8,74.54,5142.75,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No
+539,40,Female,2,28.82,5890.73,Two year,Electronic check,Fiber optic,No,Yes,No
+540,32,Female,25,80.69,5441.39,One year,Electronic check,No,Yes,No,Yes
+541,45,Male,71,35.16,1193.64,Month-to-month,Credit card,Fiber optic,No,Yes,No
+542,51,Female,47,23.09,4672.84,Two year,Mailed check,Fiber optic,Yes,No,Yes
+543,19,Female,65,117.07,4598.93,One year,Mailed check,Fiber optic,Yes,Yes,No
+544,49,Male,69,97.35,6960.45,One year,Credit card,No,Yes,No,No
+545,40,Female,27,118.01,3095.11,Two year,Electronic check,Fiber optic,No,Yes,Yes
+546,39,Female,25,67.79,3034.74,Two year,Credit card,Fiber optic,Yes,Yes,No
+547,68,Female,24,73.23,4986.36,Month-to-month,Electronic check,DSL,Yes,Yes,Yes
+548,42,Male,11,36.83,5101.27,One year,Mailed check,No,No,No,No
+549,75,Male,4,44.69,3807.35,One year,Bank transfer,Fiber optic,No,Yes,No
+550,79,Male,47,103.85,3600.17,One year,Electronic check,DSL,No,Yes,Yes
+551,78,Female,36,55.62,4003.77,Two year,Mailed check,No,Yes,No,No
+552,39,Female,43,102.68,6902.26,Month-to-month,Mailed check,No,No,No,Yes
+553,75,Male,14,90.9,3743.22,One year,Bank transfer,No,Yes,Yes,No
+554,75,Female,42,37.72,7525.46,Two year,Mailed check,No,No,Yes,No
+555,39,Female,47,70.74,4081.63,One year,Mailed check,No,No,Yes,No
+556,66,Female,69,87.74,7598.69,Month-to-month,Electronic check,No,No,Yes,Yes
+557,69,Female,45,43.5,6679.37,One year,Electronic check,Fiber optic,Yes,No,No
+558,59,Female,42,103.07,2963.21,Month-to-month,Bank transfer,Fiber optic,Yes,Yes,Yes
+559,23,Male,20,74.48,6922.77,Month-to-month,Bank transfer,Fiber optic,Yes,Yes,Yes
+560,32,Female,22,36.52,969.5,One year,Mailed check,Fiber optic,Yes,No,No
+561,71,Male,46,78.3,7407.87,One year,Electronic check,DSL,Yes,Yes,No
+562,60,Female,14,119.97,5089.98,Month-to-month,Bank transfer,Fiber optic,Yes,Yes,No
+563,77,Male,24,35.05,529.69,Two year,Bank transfer,No,Yes,Yes,No
+564,54,Female,35,101.68,5189.63,Month-to-month,Credit card,Fiber optic,Yes,No,Yes
+565,50,Male,50,40.73,7796.56,One year,Bank transfer,Fiber optic,Yes,No,Yes
+566,25,Female,14,98.24,651.43,One year,Mailed check,No,No,Yes,Yes
+567,70,Male,67,93.46,4482.03,Two year,Electronic check,Fiber optic,No,Yes,Yes
+568,77,Female,20,50.05,6007.58,Month-to-month,Bank transfer,Fiber optic,Yes,No,Yes
+569,61,Male,12,52.58,6501.04,Month-to-month,Credit card,Fiber optic,Yes,Yes,No
+570,61,Female,18,99.25,3369.24,Month-to-month,Electronic check,DSL,Yes,Yes,Yes
+571,22,Male,33,66.14,1712.92,One year,Bank transfer,Fiber optic,Yes,No,Yes
+572,56,Male,67,93.08,434.5,Month-to-month,Credit card,No,No,No,Yes
+573,21,Female,51,34.8,4679.84,Two year,Bank transfer,No,No,No,No
+574,23,Female,26,105.26,3678.0,One year,Electronic check,Fiber optic,Yes,Yes,No
+575,62,Male,28,91.09,7595.08,One year,Electronic check,Fiber optic,No,Yes,No
+576,49,Female,27,110.69,578.78,Month-to-month,Electronic check,Fiber optic,No,Yes,No
+577,69,Male,34,33.24,5514.62,Two year,Mailed check,No,Yes,Yes,No
+578,47,Male,7,79.3,297.23,One year,Bank transfer,No,Yes,No,No
+579,64,Male,15,79.91,1454.33,One year,Mailed check,DSL,Yes,Yes,Yes
+580,52,Female,35,55.35,3683.27,Month-to-month,Electronic check,DSL,Yes,Yes,No
+581,72,Male,29,65.85,3693.49,Month-to-month,Credit card,DSL,No,No,No
+582,57,Male,17,23.8,5517.03,Two year,Bank transfer,No,Yes,No,No
+583,69,Female,1,94.59,7290.68,Month-to-month,Mailed check,DSL,No,Yes,Yes
+584,33,Female,48,74.93,5148.35,Two year,Bank transfer,Fiber optic,Yes,No,No
+585,30,Female,3,25.77,7632.93,One year,Credit card,Fiber optic,No,No,No
+586,67,Female,6,88.08,7064.76,Two year,Mailed check,No,Yes,Yes,No
+587,77,Male,38,66.68,4717.55,Two year,Electronic check,DSL,Yes,Yes,No
+588,59,Male,12,23.45,6686.96,Two year,Mailed check,Fiber optic,No,Yes,No
+589,47,Male,30,116.96,5176.36,One year,Bank transfer,No,No,Yes,No
+590,36,Male,70,114.91,720.61,Month-to-month,Bank transfer,DSL,No,No,Yes
+591,34,Female,62,71.29,5950.46,One year,Bank transfer,Fiber optic,Yes,No,No
+592,73,Male,55,29.37,849.78,Month-to-month,Bank transfer,DSL,No,Yes,Yes
+593,36,Male,41,95.46,4793.25,Two year,Electronic check,No,No,Yes,No
+594,45,Female,60,69.19,5650.86,Two year,Mailed check,DSL,No,No,No
+595,75,Male,41,50.24,625.57,Two year,Electronic check,No,No,Yes,Yes
+596,72,Male,55,69.14,1923.28,Two year,Electronic check,DSL,No,Yes,Yes
+597,43,Male,35,72.24,7333.81,Two year,Electronic check,Fiber optic,No,Yes,No
+598,54,Male,67,76.27,4968.88,Month-to-month,Bank transfer,No,No,Yes,No
+599,43,Male,6,64.12,2045.66,Month-to-month,Bank transfer,No,No,No,Yes
+600,70,Male,53,80.58,5556.37,Two year,Bank transfer,No,No,Yes,Yes
+601,79,Female,0,111.87,4814.53,One year,Mailed check,DSL,Yes,No,No
+602,40,Female,43,56.23,4062.45,One year,Credit card,DSL,Yes,Yes,No
+603,26,Male,44,92.57,7811.88,Two year,Bank transfer,Fiber optic,No,Yes,No
+604,29,Male,46,109.45,5499.28,Month-to-month,Mailed check,No,Yes,No,Yes
+605,70,Female,12,65.6,3065.98,One year,Bank transfer,No,Yes,Yes,No
+606,18,Male,21,64.35,6420.58,One year,Bank transfer,DSL,No,No,Yes
+607,75,Male,20,80.21,7088.21,One year,Electronic check,DSL,No,Yes,Yes
+608,75,Male,8,,1089.24,Two year,Electronic check,Fiber optic,No,Yes,Yes
+609,18,Female,25,100.66,1684.37,One year,Electronic check,Fiber optic,No,Yes,No
+610,64,Male,8,67.65,1808.19,One year,Mailed check,DSL,No,Yes,No
+611,51,Female,14,119.61,5560.57,One year,Credit card,No,No,Yes,No
+612,49,Male,9,25.95,4864.01,One year,Credit card,Fiber optic,Yes,No,No
+613,79,Female,41,20.32,4990.03,Month-to-month,Mailed check,DSL,No,No,Yes
+614,71,Female,71,84.02,7532.11,Two year,Bank transfer,DSL,Yes,Yes,No
+615,65,Male,23,49.84,6229.7,Two year,Mailed check,No,No,Yes,Yes
+616,42,Female,48,44.04,1110.7,Month-to-month,Bank transfer,DSL,No,No,No
+617,57,Male,25,51.19,2845.31,Month-to-month,Mailed check,DSL,Yes,No,Yes
+618,62,Female,36,45.6,3539.61,Two year,Mailed check,Fiber optic,No,Yes,No
+619,70,Male,67,23.08,3228.1,One year,Mailed check,DSL,No,Yes,Yes
+620,18,Male,49,117.15,5387.54,One year,Credit card,DSL,Yes,No,No
+621,33,Female,23,42.07,7145.96,Two year,Electronic check,Fiber optic,No,Yes,No
+622,78,Male,18,93.4,2517.81,One year,Mailed check,No,Yes,No,Yes
+623,56,Male,59,96.26,4459.83,Month-to-month,Credit card,No,No,Yes,Yes
+624,22,Female,38,112.93,6336.33,One year,Electronic check,Fiber optic,No,No,No
+625,39,Male,17,23.05,3388.12,One year,Electronic check,Fiber optic,Yes,No,No
+626,46,Male,18,107.2,1428.13,One year,Mailed check,No,No,Yes,No
+627,72,Female,35,72.72,3852.11,Two year,Bank transfer,No,Yes,No,No
+628,20,Female,54,83.25,536.26,Month-to-month,Bank transfer,No,Yes,Yes,Yes
+629,29,Male,68,84.45,7544.83,One year,Bank transfer,No,Yes,Yes,No
+630,43,Male,46,,691.09,Two year,Mailed check,No,No,Yes,No
+631,33,Female,48,53.34,3563.81,One year,Bank transfer,Fiber optic,No,Yes,No
+632,68,Female,32,93.31,4286.06,Month-to-month,Credit card,DSL,Yes,No,Yes
+633,54,Male,20,72.86,7883.9,One year,Credit card,No,No,Yes,No
+634,39,Female,21,99.34,1411.57,Month-to-month,Credit card,No,No,Yes,No
+635,74,Male,47,119.05,1004.01,One year,Credit card,DSL,No,Yes,No
+636,46,Male,36,40.07,168.78,Month-to-month,Electronic check,DSL,Yes,Yes,No
+637,31,Male,14,119.46,1329.01,One year,Credit card,DSL,,No,No
+638,45,Male,34,28.98,1737.46,Month-to-month,Bank transfer,DSL,Yes,Yes,Yes
+639,22,Male,70,20.23,5081.59,One year,Mailed check,DSL,No,No,Yes
+640,64,Female,31,24.42,1835.68,One year,Bank transfer,DSL,No,No,No
+641,66,Female,10,54.18,262.11,Two year,Credit card,Fiber optic,Yes,No,No
+642,47,Female,9,83.29,6630.28,Two year,Electronic check,DSL,No,Yes,No
+643,63,Female,56,26.9,2988.21,Month-to-month,Credit card,DSL,Yes,Yes,No
+644,79,Male,24,,2894.2,One year,Mailed check,Fiber optic,No,Yes,No
+645,69,Male,1,113.71,2489.58,Month-to-month,Bank transfer,DSL,Yes,Yes,No
+646,22,Male,63,102.19,7805.45,Two year,Mailed check,No,No,No,No
+647,29,Male,34,100.92,1443.91,Month-to-month,Mailed check,No,No,No,No
+648,33,Female,6,108.44,7196.08,Month-to-month,Mailed check,DSL,No,Yes,Yes
+649,43,Male,17,90.0,6236.75,Two year,Bank transfer,Fiber optic,Yes,Yes,No
+650,43,Male,66,30.44,704.19,One year,Credit card,No,Yes,Yes,No
+651,65,Female,41,59.91,7895.16,Month-to-month,Mailed check,Fiber optic,Yes,Yes,No
+652,38,Female,38,92.31,2243.79,Two year,Bank transfer,No,No,Yes,No
+653,56,Female,40,48.03,878.81,One year,Electronic check,DSL,,Yes,No
+654,53,Female,23,88.74,6651.58,Two year,Bank transfer,Fiber optic,Yes,Yes,No
+655,50,Male,59,22.45,5682.74,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes
+656,79,Male,45,50.61,4976.03,One year,Bank transfer,Fiber optic,Yes,No,No
+657,47,Female,18,74.91,1332.25,One year,Credit card,No,Yes,No,No
+658,54,Male,67,83.21,3880.12,Two year,Mailed check,No,Yes,No,No
+659,40,Male,41,77.7,6266.39,Two year,Credit card,No,Yes,Yes,No
+660,75,Male,31,89.78,2498.63,Two year,Bank transfer,DSL,Yes,Yes,No
+661,27,Female,38,20.61,2562.35,One year,Mailed check,No,Yes,Yes,No
+662,71,Male,35,30.09,124.81,One year,Electronic check,DSL,Yes,Yes,Yes
+663,22,Female,35,106.89,1476.52,Month-to-month,Bank transfer,Fiber optic,No,Yes,No
+664,53,Male,2,88.17,7015.7,One year,Mailed check,Fiber optic,No,No,No
+665,51,Male,7,31.29,3589.8,Month-to-month,Electronic check,DSL,Yes,Yes,Yes
+666,69,Male,69,104.21,7875.45,Two year,Electronic check,No,No,No,No
+667,48,Female,40,44.22,3226.09,Two year,Credit card,DSL,No,Yes,Yes
+668,27,Male,67,67.83,5749.97,One year,Bank transfer,Fiber optic,Yes,No,No
+669,75,Female,12,34.52,2327.16,Two year,Electronic check,Fiber optic,Yes,Yes,No
+670,36,Female,48,91.01,2974.1,Two year,Mailed check,DSL,Yes,No,No
+671,75,Female,59,86.69,1606.74,One year,Electronic check,No,No,Yes,No
+672,49,Male,1,41.11,2841.79,Month-to-month,Electronic check,No,,Yes,Yes
+673,18,Male,59,106.34,4423.18,One year,Credit card,DSL,No,Yes,No
+674,73,Male,4,60.13,7935.01,Month-to-month,Credit card,DSL,Yes,Yes,Yes
+675,22,Male,43,49.25,5347.19,One year,Mailed check,No,No,No,Yes
+676,62,Female,26,35.23,1674.04,One year,Credit card,Fiber optic,No,Yes,Yes
+677,21,Female,31,46.62,455.2,Two year,Electronic check,DSL,Yes,No,No
+678,33,Female,20,22.2,1098.22,One year,Electronic check,No,Yes,Yes,No
+679,41,Male,7,78.33,4544.19,One year,Credit card,No,No,No,Yes
+680,33,Female,71,104.22,6144.77,Month-to-month,Electronic check,Fiber optic,No,Yes,Yes
+681,72,Male,49,74.9,7529.31,Two year,Electronic check,Fiber optic,Yes,Yes,No
+682,19,Female,66,41.93,225.0,Month-to-month,Mailed check,Fiber optic,Yes,No,No
+683,66,Male,43,23.37,4229.81,Month-to-month,Credit card,Fiber optic,No,Yes,No
+684,45,Male,57,41.46,3819.85,Two year,Electronic check,Fiber optic,Yes,Yes,No
+685,49,Female,2,61.61,5282.83,Two year,Credit card,DSL,No,No,Yes
+686,44,Female,69,95.96,4520.67,Two year,Mailed check,No,Yes,Yes,No
+687,37,Female,1,38.78,5527.61,One year,Credit card,DSL,Yes,No,No
+688,41,Female,43,91.98,5298.85,Two year,Electronic check,DSL,Yes,Yes,No
+689,29,Male,1,106.69,1024.39,Two year,Credit card,DSL,,No,Yes
+690,67,Female,34,65.39,6417.77,Two year,Electronic check,DSL,Yes,No,No
+691,52,Female,29,102.14,1073.54,Month-to-month,Electronic check,DSL,No,No,Yes
+692,77,Female,7,75.47,5618.39,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes
+693,50,Male,21,83.71,3387.55,One year,Mailed check,Fiber optic,No,Yes,No
+694,50,Male,43,72.63,4159.42,Month-to-month,Credit card,No,No,Yes,No
+695,78,Female,57,66.32,7236.05,One year,Mailed check,DSL,Yes,No,No
+696,68,Male,35,43.47,7130.08,Month-to-month,Credit card,No,No,Yes,Yes
+697,60,Female,68,50.32,6561.06,Two year,Mailed check,Fiber optic,No,Yes,No
+698,54,Male,30,49.0,4130.17,Month-to-month,Bank transfer,Fiber optic,No,Yes,No
+699,29,Male,46,76.33,5916.29,One year,Electronic check,Fiber optic,No,No,No
+700,20,Male,54,32.0,4151.89,Month-to-month,Electronic check,DSL,Yes,Yes,No
+701,18,Male,61,111.68,6969.89,Two year,Mailed check,DSL,Yes,Yes,No
+702,50,Female,29,92.07,3281.93,One year,Bank transfer,Fiber optic,Yes,No,No
+703,57,Female,54,60.14,7764.86,Two year,Electronic check,No,No,Yes,Yes
+704,27,Female,15,35.86,7465.35,Two year,Credit card,No,No,No,No
+705,60,Male,11,108.2,5958.66,One year,Mailed check,Fiber optic,Yes,No,Yes
+706,61,Female,16,102.38,2307.39,Two year,Electronic check,No,Yes,No,No
+707,46,Female,15,92.17,1140.06,Two year,Electronic check,Fiber optic,No,Yes,Yes
+708,30,Female,11,47.15,6852.16,Month-to-month,Mailed check,No,Yes,Yes,Yes
+709,29,Male,7,60.24,1405.89,Two year,Mailed check,Fiber optic,Yes,No,Yes
+710,48,Male,2,30.27,6848.66,Two year,Credit card,No,No,No,Yes
+711,63,Male,15,38.9,3977.04,Two year,Credit card,DSL,Yes,No,No
+712,19,Female,29,98.3,3311.8,Two year,Electronic check,Fiber optic,No,No,No
+713,78,Female,22,91.5,7235.21,One year,Electronic check,Fiber optic,Yes,No,No
+714,68,Female,4,79.35,4870.42,Month-to-month,Mailed check,No,No,No,No
+715,67,Male,64,109.57,4655.25,Two year,Electronic check,Fiber optic,No,Yes,Yes
+716,52,Male,29,78.33,4514.25,Two year,Electronic check,Fiber optic,No,No,No
+717,40,Female,20,66.7,3032.24,One year,Mailed check,Fiber optic,No,No,Yes
+718,34,Male,69,54.04,6306.58,Two year,Electronic check,DSL,No,No,No
+719,43,Male,21,114.04,2097.11,One year,Electronic check,DSL,Yes,Yes,No
+720,25,Male,71,28.27,7517.27,Month-to-month,Bank transfer,No,Yes,Yes,Yes
+721,46,Male,31,113.09,7162.48,Month-to-month,Credit card,DSL,Yes,Yes,Yes
+722,43,Female,32,102.67,2766.09,Two year,Mailed check,No,No,Yes,No
+723,27,Male,15,32.99,5862.76,Two year,Bank transfer,DSL,Yes,No,No
+724,43,Male,37,76.5,4628.46,Two year,Credit card,No,No,Yes,Yes
+725,79,Male,13,106.65,2767.43,One year,Credit card,DSL,No,No,Yes
+726,51,Male,35,77.18,7909.32,Two year,Credit card,DSL,Yes,No,Yes
+727,68,Female,22,110.72,299.38,Two year,Bank transfer,No,No,No,Yes
+728,58,Female,65,,2095.9,Month-to-month,Bank transfer,Fiber optic,Yes,No,Yes
+729,24,Male,1,62.24,4208.59,Two year,Credit card,Fiber optic,No,No,Yes
+730,21,Male,64,57.73,4223.43,Month-to-month,Electronic check,DSL,,No,Yes
+731,75,Male,66,113.63,4752.57,Two year,Electronic check,No,Yes,Yes,Yes
+732,70,Male,51,87.51,6038.24,Month-to-month,Bank transfer,Fiber optic,No,Yes,Yes
+733,67,Male,61,31.6,5025.47,Two year,Bank transfer,No,Yes,Yes,No
+734,62,Male,22,24.23,4842.22,Month-to-month,Bank transfer,Fiber optic,No,Yes,No
+735,28,Female,25,76.46,522.76,One year,Credit card,No,Yes,Yes,No
+736,46,Male,67,113.02,3074.59,Month-to-month,Electronic check,DSL,No,No,Yes
+737,73,Female,54,104.42,1933.24,Month-to-month,Bank transfer,No,Yes,Yes,Yes
+738,53,Female,5,87.58,2196.42,Month-to-month,Bank transfer,Fiber optic,Yes,Yes,No
+739,42,Male,34,33.91,4479.27,Two year,Mailed check,DSL,No,Yes,No
+740,38,Female,21,45.42,1676.09,Two year,Credit card,No,Yes,No,Yes
+741,78,Female,42,107.55,2422.2,Two year,Mailed check,Fiber optic,No,No,Yes
+742,74,Female,14,38.28,1972.97,One year,Electronic check,DSL,No,No,Yes
+743,53,Female,59,47.84,7593.17,One year,Mailed check,No,Yes,Yes,No
+744,27,Female,11,32.96,7562.86,Month-to-month,Mailed check,Fiber optic,Yes,Yes,No
+745,54,Female,48,87.61,4918.54,One year,Mailed check,No,Yes,Yes,No
+746,26,Male,41,114.4,7403.73,Month-to-month,Credit card,No,Yes,Yes,Yes
+747,41,Female,37,46.9,6307.92,Month-to-month,Electronic check,DSL,Yes,Yes,No
+748,52,Female,44,67.54,4760.59,Month-to-month,Mailed check,DSL,No,No,No
+749,66,Female,34,83.43,150.84,One year,Credit card,Fiber optic,Yes,Yes,No
+750,52,Male,29,119.95,6202.88,Two year,Electronic check,DSL,No,No,No
+751,65,Female,29,30.48,5649.66,One year,Bank transfer,Fiber optic,Yes,Yes,No
+752,53,Male,5,69.86,4960.5,Month-to-month,Mailed check,No,Yes,No,Yes
+753,35,Female,66,58.51,6107.35,Month-to-month,Electronic check,No,Yes,No,Yes
+754,66,Male,6,106.58,4152.09,One year,Mailed check,Fiber optic,No,No,No
+755,56,Male,51,67.6,5662.26,Month-to-month,Bank transfer,No,Yes,No,Yes
+756,49,Female,13,31.1,7487.86,Month-to-month,Electronic check,DSL,No,Yes,No
+757,41,Female,14,83.44,3068.86,One year,Credit card,No,No,Yes,No
+758,40,Male,20,97.08,5694.16,One year,Electronic check,DSL,No,Yes,No
+759,79,Female,34,20.29,3857.93,One year,Credit card,Fiber optic,Yes,No,No
+760,49,Male,65,105.9,5427.76,Month-to-month,Electronic check,Fiber optic,No,Yes,Yes
+761,54,Male,1,38.6,6126.86,Month-to-month,Credit card,No,Yes,Yes,Yes
+762,29,Male,34,75.21,459.07,Two year,Bank transfer,No,No,Yes,No
+763,66,Male,19,61.58,5208.14,Two year,Bank transfer,DSL,Yes,Yes,No
+764,72,Male,9,91.97,1891.26,One year,Bank transfer,DSL,No,No,No
+765,30,Female,24,57.12,5393.26,Two year,Electronic check,No,,No,No
+766,40,Male,65,106.98,3799.81,Month-to-month,Bank transfer,No,Yes,Yes,Yes
+767,42,Male,24,93.05,6211.07,Two year,Mailed check,Fiber optic,Yes,Yes,No
+768,52,Female,53,84.77,1074.87,Month-to-month,Bank transfer,Fiber optic,No,Yes,No
+769,58,Male,32,99.62,5047.95,One year,Credit card,Fiber optic,No,No,Yes
+770,47,Female,35,95.4,2299.92,One year,Credit card,No,Yes,No,Yes
+771,34,Female,13,23.59,6838.56,Month-to-month,Credit card,No,No,No,No
+772,66,Female,64,59.47,7434.23,Two year,Electronic check,No,No,Yes,Yes
+773,79,Male,53,113.08,7971.55,One year,Mailed check,Fiber optic,No,No,No
+774,37,Male,51,,6388.46,One year,Bank transfer,No,No,No,No
+775,65,Male,2,93.71,6054.5,Two year,Mailed check,DSL,No,No,Yes
+776,42,Female,40,117.46,1802.46,Two year,Mailed check,No,No,No,No
+777,39,Male,5,25.22,2754.46,Month-to-month,Credit card,No,No,No,Yes
+778,30,Female,24,88.22,3778.89,Two year,Credit card,No,Yes,Yes,Yes
+779,76,Male,12,,6209.71,Two year,Credit card,No,Yes,Yes,Yes
+780,36,Female,7,77.92,7328.23,Two year,Electronic check,No,No,Yes,Yes
+781,66,Male,20,28.53,1594.2,Month-to-month,Mailed check,DSL,Yes,Yes,No
+782,53,Male,67,24.3,7386.7,Month-to-month,Mailed check,DSL,Yes,No,Yes
+783,29,Male,24,86.69,5595.43,One year,Electronic check,No,Yes,Yes,No
+784,78,Female,67,102.33,4925.09,Month-to-month,Electronic check,Fiber optic,No,Yes,No
+785,58,Female,44,,1678.75,One year,Electronic check,No,No,Yes,No
+786,36,Male,59,74.38,538.65,Two year,Mailed check,No,No,No,No
+787,29,Male,11,29.99,4590.87,One year,Mailed check,No,No,Yes,No
+788,26,Female,31,88.8,5246.97,One year,Credit card,Fiber optic,No,No,Yes
+789,24,Female,12,44.19,1765.17,Two year,Credit card,Fiber optic,Yes,No,No
+790,45,Female,30,111.11,4496.0,One year,Mailed check,Fiber optic,No,No,No
+791,31,Male,19,103.83,6866.3,Month-to-month,Credit card,DSL,Yes,Yes,No
+792,48,Female,17,90.94,6697.02,Month-to-month,Electronic check,Fiber optic,No,No,Yes
+793,69,Male,59,114.88,7426.11,Month-to-month,Bank transfer,DSL,Yes,Yes,Yes
+794,36,Female,62,23.14,2990.5,Month-to-month,Credit card,DSL,No,Yes,Yes
+795,75,Male,5,93.62,2612.59,One year,Mailed check,Fiber optic,No,Yes,No
+796,64,Female,31,53.02,6020.47,One year,Credit card,Fiber optic,No,No,No
+797,33,Female,42,110.61,3505.79,Two year,Credit card,Fiber optic,No,No,No
+798,70,Female,1,46.67,791.63,One year,Credit card,DSL,No,Yes,Yes
+799,22,Female,59,92.49,2334.13,One year,Bank transfer,No,No,No,Yes
+800,52,Female,22,107.76,3406.8,One year,Electronic check,Fiber optic,Yes,No,No
+801,29,Male,30,24.17,2410.88,Two year,Mailed check,Fiber optic,No,No,Yes
+802,42,Female,4,59.76,2724.42,Month-to-month,Bank transfer,Fiber optic,Yes,Yes,No
+803,69,Female,33,96.23,2420.83,One year,Mailed check,DSL,No,No,Yes
+804,76,Female,9,65.49,427.84,Two year,Mailed check,DSL,Yes,No,Yes
+805,38,Male,1,46.73,5133.05,Two year,Mailed check,No,Yes,Yes,Yes
+806,53,Female,10,41.98,4818.61,Two year,Bank transfer,Fiber optic,Yes,No,Yes
+807,70,Male,49,33.15,5261.73,Month-to-month,Electronic check,DSL,Yes,Yes,Yes
+808,40,Female,30,105.71,1619.25,One year,Mailed check,No,Yes,No,Yes
+809,33,Female,55,77.54,2435.67,Two year,Electronic check,Fiber optic,Yes,No,No
+810,74,Male,8,27.64,4994.97,Month-to-month,Electronic check,DSL,No,No,Yes
+811,56,Female,20,58.26,4837.06,Two year,Credit card,Fiber optic,Yes,No,No
+812,62,Male,27,56.77,4100.01,Two year,Bank transfer,Fiber optic,No,No,Yes
+813,70,Male,61,38.17,2868.26,Two year,Bank transfer,DSL,No,No,No
+814,59,Female,6,63.55,7312.15,Two year,Credit card,DSL,Yes,Yes,No
+815,75,Male,15,53.21,2784.18,Two year,Credit card,DSL,Yes,No,No
+816,56,Female,3,,3699.39,Month-to-month,Electronic check,Fiber optic,No,No,Yes
+817,31,Female,3,93.9,5457.1,One year,Mailed check,Fiber optic,Yes,No,No
+818,48,Male,39,42.33,4389.87,One year,Bank transfer,No,Yes,Yes,No
+819,75,Male,16,84.19,2840.4,One year,Mailed check,Fiber optic,Yes,Yes,No
+820,22,Male,51,77.06,3541.59,One year,Mailed check,DSL,Yes,Yes,No
+821,52,Male,51,,6376.4,Month-to-month,Credit card,Fiber optic,Yes,No,Yes
+822,40,Female,35,86.3,2297.22,Month-to-month,Mailed check,No,,No,No
+823,46,Female,37,74.84,1223.82,Month-to-month,Electronic check,No,Yes,Yes,Yes
+824,60,Male,49,,2573.99,Two year,Credit card,DSL,No,Yes,No
+825,28,Female,62,87.56,6811.32,Two year,Mailed check,DSL,Yes,Yes,Yes
+826,35,Female,62,74.7,803.02,Two year,Credit card,No,No,No,No
+827,64,Female,61,102.98,7934.4,One year,Electronic check,No,No,Yes,No
+828,29,Female,6,80.61,4373.92,Two year,Electronic check,No,No,No,No
+829,26,Male,26,49.11,7880.28,One year,Mailed check,DSL,No,No,No
+830,27,Male,13,40.71,7518.07,Two year,Credit card,No,Yes,No,No
+831,75,Female,70,35.23,3677.23,One year,Mailed check,No,No,Yes,No
+832,61,Male,4,,1668.08,Two year,Mailed check,DSL,No,No,Yes
+833,34,Male,54,91.01,1402.59,Two year,Credit card,Fiber optic,No,Yes,Yes
+834,78,Male,1,113.74,1995.92,Month-to-month,Mailed check,Fiber optic,No,Yes,Yes
+835,55,Female,61,80.33,5710.05,Two year,Electronic check,No,No,Yes,No
+836,24,Female,20,67.34,2256.3,Two year,Credit card,Fiber optic,Yes,Yes,No
+837,63,Female,20,25.97,2797.26,Month-to-month,Credit card,Fiber optic,Yes,No,Yes
+838,30,Male,9,87.16,3645.35,One year,Credit card,Fiber optic,No,No,Yes
+839,57,Female,57,78.22,7314.54,Month-to-month,Credit card,Fiber optic,Yes,No,Yes
+840,59,Female,38,119.02,1596.21,Month-to-month,Mailed check,No,Yes,No,No
+841,26,Male,4,43.92,139.71,One year,Mailed check,Fiber optic,No,Yes,No
+842,67,Female,64,73.07,574.76,Two year,Electronic check,Fiber optic,No,Yes,No
+843,44,Female,12,85.1,7247.65,One year,Bank transfer,DSL,No,Yes,No
+844,75,Male,52,84.46,5215.38,Two year,Bank transfer,No,Yes,Yes,No
+845,19,Male,44,76.13,2257.02,Two year,Electronic check,DSL,No,No,No
+846,22,Male,31,97.69,1499.82,One year,Bank transfer,DSL,Yes,Yes,No
+847,46,Female,35,40.5,2424.71,Month-to-month,Electronic check,No,Yes,No,No
+848,54,Female,59,92.56,1006.9,One year,Mailed check,Fiber optic,Yes,Yes,No
+849,55,Female,10,81.97,7538.11,Two year,Credit card,DSL,No,Yes,Yes
+850,36,Male,62,109.61,6295.23,One year,Credit card,No,Yes,Yes,No
+851,25,Male,20,104.72,3752.89,One year,Mailed check,Fiber optic,No,Yes,Yes
+852,65,Female,51,51.51,6933.2,Two year,Credit card,No,No,No,No
+853,62,Female,54,47.62,2070.72,Month-to-month,Credit card,DSL,No,No,No
+854,18,Male,25,118.17,5765.25,One year,Bank transfer,Fiber optic,No,No,No
+855,39,Male,67,72.73,6863.45,Two year,Mailed check,Fiber optic,No,No,No
+856,69,Male,33,110.64,2918.47,Two year,Bank transfer,No,Yes,Yes,No
+857,34,Male,51,36.39,6083.97,One year,Bank transfer,Fiber optic,Yes,Yes,Yes
+858,24,Female,51,84.28,2431.07,Month-to-month,Credit card,DSL,Yes,No,Yes
+859,42,Male,28,100.99,2460.97,One year,Credit card,DSL,Yes,No,No
+860,62,Female,37,114.74,945.75,Month-to-month,Mailed check,DSL,Yes,Yes,Yes
+861,21,Female,41,,3576.46,Month-to-month,Credit card,No,No,Yes,No
+862,53,Female,20,92.5,5864.72,Month-to-month,Credit card,Fiber optic,No,No,No
+863,23,Male,41,73.88,7527.74,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes
+864,77,Male,12,26.06,4870.0,One year,Credit card,Fiber optic,Yes,No,No
+865,48,Male,63,89.0,6918.77,Two year,Bank transfer,DSL,Yes,Yes,No
+866,36,Male,16,89.01,6597.71,Two year,Mailed check,Fiber optic,No,No,No
+867,78,Female,8,113.06,1469.41,Two year,Credit card,DSL,No,No,Yes
+868,61,Male,40,69.73,3937.96,Two year,Electronic check,Fiber optic,No,No,Yes
+869,71,Male,0,43.03,1023.7,Two year,Mailed check,DSL,Yes,No,Yes
+870,56,Female,1,24.46,5489.01,Two year,Mailed check,Fiber optic,Yes,No,No
+871,44,Male,59,61.56,7604.21,One year,Electronic check,No,Yes,Yes,Yes
+872,27,Female,47,50.19,1183.01,Month-to-month,Credit card,No,Yes,No,No
+873,43,Female,28,96.11,5897.68,Two year,Credit card,DSL,No,Yes,Yes
+874,36,Female,9,55.43,5094.68,One year,Mailed check,DSL,Yes,No,Yes
+875,56,Female,57,114.91,4710.48,Two year,Mailed check,Fiber optic,Yes,No,Yes
+876,79,Female,59,116.23,3181.95,Two year,Credit card,Fiber optic,Yes,No,Yes
+877,20,Female,20,82.09,2905.54,Month-to-month,Credit card,No,No,Yes,Yes
+878,62,Female,27,112.87,457.47,Month-to-month,Bank transfer,Fiber optic,No,Yes,Yes
+879,30,Female,33,96.09,1821.48,Month-to-month,Mailed check,DSL,Yes,Yes,Yes
+880,67,Male,7,74.69,219.9,Two year,Mailed check,DSL,No,No,No
+881,45,Male,58,38.03,4693.2,Two year,Electronic check,DSL,No,No,No
+882,79,Male,71,65.86,936.24,Two year,Bank transfer,DSL,No,Yes,No
+883,75,Male,48,76.09,6996.85,Month-to-month,Credit card,DSL,No,Yes,No
+884,37,Female,16,106.4,4232.83,One year,Bank transfer,No,No,No,Yes
+885,45,Male,59,68.13,5627.55,Two year,Credit card,No,Yes,Yes,No
+886,25,Female,44,109.77,3345.77,Two year,Credit card,DSL,Yes,No,Yes
+887,78,Male,68,87.43,4528.58,Two year,Bank transfer,Fiber optic,Yes,Yes,No
+888,58,Male,31,33.7,7547.01,One year,Mailed check,DSL,No,Yes,Yes
+889,56,Male,43,119.5,753.6,Two year,Credit card,No,No,Yes,Yes
+890,18,Female,64,72.72,2106.11,One year,Bank transfer,DSL,No,No,No
+891,20,Male,7,59.19,6261.91,Two year,Electronic check,No,No,No,Yes
+892,30,Female,71,85.91,880.02,One year,Bank transfer,No,Yes,Yes,Yes
+893,45,Female,42,30.89,697.72,Two year,Electronic check,DSL,Yes,No,Yes
+894,79,Male,0,83.65,2956.18,Month-to-month,Credit card,DSL,Yes,No,Yes
+895,74,Male,50,69.82,828.13,Month-to-month,Bank transfer,Fiber optic,Yes,No,No
+896,77,Male,23,60.67,4722.12,Month-to-month,Bank transfer,No,Yes,No,Yes
+897,66,Female,23,115.3,1887.57,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes
+898,42,Male,16,72.25,7176.01,Two year,Bank transfer,DSL,No,No,Yes
+899,73,Female,4,41.91,6289.65,Month-to-month,Bank transfer,No,No,No,No
+900,50,Female,19,65.9,5627.67,One year,Credit card,Fiber optic,Yes,Yes,No
+901,55,Male,20,111.94,4973.86,Month-to-month,Bank transfer,Fiber optic,No,No,No
+902,70,Male,57,37.61,6921.38,Month-to-month,Mailed check,Fiber optic,,No,No
+903,23,Female,30,41.4,1862.19,Month-to-month,Electronic check,DSL,Yes,No,No
+904,75,Female,10,21.3,6997.56,Two year,Bank transfer,DSL,No,Yes,No
+905,61,Female,51,21.42,6336.99,Month-to-month,Electronic check,DSL,Yes,Yes,No
+906,62,Male,14,102.94,6010.47,One year,Electronic check,No,Yes,No,No
+907,49,Female,6,93.21,4533.92,Month-to-month,Electronic check,DSL,Yes,No,Yes
+908,62,Male,27,55.5,2045.33,Month-to-month,Bank transfer,No,No,Yes,No
+909,78,Female,50,89.83,3446.03,Month-to-month,Bank transfer,Fiber optic,No,Yes,Yes
+910,64,Female,57,59.52,6369.21,One year,Electronic check,Fiber optic,No,Yes,No
+911,38,Male,4,115.29,351.05,Month-to-month,Mailed check,DSL,No,No,Yes
+912,33,Female,4,116.71,6278.2,One year,Electronic check,Fiber optic,Yes,No,Yes
+913,71,Male,7,59.28,1996.56,One year,Mailed check,DSL,No,Yes,Yes
+914,38,Male,63,105.42,1240.04,Month-to-month,Electronic check,No,No,No,No
+915,28,Female,9,97.31,1014.04,One year,Credit card,Fiber optic,No,No,No
+916,77,Male,37,51.0,315.28,Two year,Electronic check,DSL,Yes,No,Yes
+917,54,Male,7,43.2,4236.33,Month-to-month,Electronic check,Fiber optic,No,No,Yes
+918,53,Female,24,65.82,1824.25,Month-to-month,Bank transfer,Fiber optic,No,No,Yes
+919,52,Male,65,98.13,7916.51,One year,Mailed check,DSL,Yes,No,No
+920,36,Male,49,116.02,4638.05,One year,Credit card,Fiber optic,Yes,No,Yes
+921,37,Male,66,96.36,1189.29,Month-to-month,Mailed check,Fiber optic,Yes,Yes,Yes
+922,74,Female,48,105.52,5541.22,Two year,Credit card,Fiber optic,Yes,Yes,No
+923,35,Male,35,80.31,7192.17,One year,Electronic check,Fiber optic,No,Yes,No
+924,64,Female,67,103.54,5986.92,One year,Bank transfer,No,Yes,Yes,No
+925,58,Female,40,98.44,703.87,Two year,Bank transfer,Fiber optic,No,Yes,Yes
+926,66,Male,61,57.7,7177.49,Two year,Mailed check,Fiber optic,No,Yes,No
+927,31,Male,9,75.2,6372.04,Month-to-month,Bank transfer,DSL,No,Yes,Yes
+928,32,Male,20,100.48,1350.6,Two year,Mailed check,No,No,Yes,No
+929,48,Female,35,24.61,509.11,Month-to-month,Mailed check,DSL,No,Yes,Yes
+930,18,Male,11,100.81,4502.75,Two year,Credit card,DSL,Yes,No,Yes
+931,70,Male,1,37.79,1332.68,One year,Mailed check,DSL,No,No,No
+932,71,Male,12,,6693.27,Month-to-month,Credit card,No,No,Yes,Yes
+933,71,Male,52,100.83,2930.84,Month-to-month,Bank transfer,DSL,No,No,Yes
+934,20,Male,31,45.38,7311.85,Month-to-month,Mailed check,DSL,Yes,No,Yes
+935,33,Female,15,44.58,4568.94,Two year,Mailed check,DSL,No,Yes,Yes
+936,40,Female,31,60.28,1543.11,One year,Electronic check,Fiber optic,No,Yes,No
+937,74,Male,31,109.46,1202.83,Month-to-month,Mailed check,DSL,Yes,Yes,No
+938,28,Male,10,20.04,4654.13,Month-to-month,Mailed check,No,No,No,Yes
+939,29,Male,9,110.14,6118.88,Month-to-month,Electronic check,No,No,No,Yes
+940,27,Male,14,35.38,6273.89,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No
+941,49,Female,16,119.01,2278.48,One year,Bank transfer,No,No,No,Yes
+942,33,Male,39,115.48,1713.55,Two year,Mailed check,No,No,No,Yes
+943,25,Female,17,69.47,232.37,One year,Bank transfer,Fiber optic,No,No,No
+944,55,Female,54,71.27,5465.67,Month-to-month,Bank transfer,DSL,No,Yes,No
+945,29,Male,24,68.15,704.89,One year,Electronic check,Fiber optic,No,No,Yes
+946,41,Female,58,83.54,3424.01,Month-to-month,Credit card,DSL,Yes,No,Yes
+947,45,Female,21,29.07,4853.29,Two year,Bank transfer,DSL,,No,No
+948,70,Female,29,23.26,7503.16,Two year,Credit card,No,Yes,No,Yes
+949,25,Female,43,25.77,2563.24,Two year,Mailed check,Fiber optic,No,No,No
+950,75,Male,31,64.44,2073.2,Month-to-month,Electronic check,No,No,No,No
+951,45,Male,50,47.55,5267.87,One year,Mailed check,No,No,No,No
+952,53,Female,45,82.2,4991.99,Two year,Mailed check,DSL,Yes,Yes,No
+953,43,Male,20,119.24,2723.67,Month-to-month,Electronic check,No,No,Yes,No
+954,25,Male,31,58.63,7432.0,Month-to-month,Mailed check,Fiber optic,No,No,No
+955,75,Male,38,77.38,6774.41,One year,Electronic check,No,No,Yes,No
+956,77,Male,11,61.56,1869.46,Two year,Credit card,No,Yes,No,Yes
+957,67,Male,46,104.73,1989.23,Month-to-month,Mailed check,DSL,,No,Yes
+958,45,Female,17,110.22,4147.17,One year,Electronic check,Fiber optic,No,No,No
+959,45,Male,20,107.74,6211.22,Two year,Bank transfer,No,No,Yes,No
+960,54,Male,12,117.44,447.92,One year,Mailed check,DSL,No,No,Yes
+961,58,Male,20,22.75,5577.35,One year,Credit card,No,Yes,No,No
+962,53,Male,7,103.98,5221.06,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes
+963,44,Female,45,95.18,1928.69,Month-to-month,Mailed check,No,Yes,Yes,Yes
+964,71,Female,6,42.87,5482.69,Month-to-month,Mailed check,No,No,No,Yes
+965,34,Female,22,115.63,7527.45,One year,Mailed check,DSL,Yes,Yes,No
+966,26,Female,21,34.82,469.61,Month-to-month,Credit card,No,No,Yes,No
+967,50,Male,21,87.95,2625.25,One year,Electronic check,DSL,No,No,No
+968,70,Female,28,42.49,3561.6,One year,Bank transfer,Fiber optic,Yes,No,No
+969,37,Male,12,63.14,7204.16,Month-to-month,Bank transfer,No,No,No,No
+970,30,Male,1,91.92,7701.87,Two year,Bank transfer,Fiber optic,Yes,Yes,No
+971,45,Male,28,76.33,3608.51,Two year,Electronic check,Fiber optic,No,Yes,Yes
+972,65,Male,51,62.75,6025.22,Two year,Bank transfer,No,No,Yes,No
+973,46,Male,26,52.63,4300.12,One year,Credit card,DSL,Yes,No,Yes
+974,30,Female,49,103.97,4348.49,One year,Electronic check,Fiber optic,No,Yes,No
+975,63,Female,22,34.38,2296.99,One year,Mailed check,Fiber optic,No,Yes,No
+976,52,Female,43,63.01,1813.95,Month-to-month,Credit card,No,No,No,Yes
+977,78,Female,21,110.38,2375.24,One year,Mailed check,No,No,No,Yes
+978,23,Male,42,104.58,4494.99,Month-to-month,Bank transfer,No,No,No,No
+979,35,Female,36,60.09,330.33,Month-to-month,Credit card,No,No,Yes,No
+980,68,Male,60,96.31,7267.27,Two year,Electronic check,No,No,No,Yes
+981,22,Female,55,102.32,1334.64,Two year,Credit card,No,No,Yes,No
+982,64,Male,2,108.89,1838.7,Two year,Mailed check,DSL,Yes,Yes,No
+983,42,Male,62,74.45,4194.38,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes
+984,19,Female,18,40.45,5709.91,Month-to-month,Credit card,DSL,No,No,No
+985,27,Male,22,45.53,856.26,Month-to-month,Credit card,DSL,No,No,No
+986,73,Male,28,49.57,2609.79,One year,Credit card,No,Yes,No,No
+987,47,Female,29,79.38,7752.53,Month-to-month,Credit card,Fiber optic,No,No,Yes
+988,67,Male,38,23.28,2172.51,Two year,Electronic check,DSL,Yes,Yes,No
+989,76,Female,24,83.6,2573.1,Two year,Mailed check,No,Yes,Yes,No
+990,62,Female,7,56.44,6708.34,Month-to-month,Credit card,No,Yes,Yes,Yes
+991,22,Female,57,49.52,496.69,Month-to-month,Electronic check,Fiber optic,No,No,Yes
+992,72,Male,15,107.95,3770.44,Two year,Mailed check,DSL,No,Yes,No
+993,73,Male,71,66.0,3098.97,Month-to-month,Credit card,DSL,No,No,Yes
+994,50,Male,0,29.51,2601.04,Two year,Mailed check,DSL,Yes,No,No
+995,71,Female,4,102.67,2357.03,One year,Mailed check,No,Yes,Yes,No
+996,18,Male,2,24.76,821.86,Two year,Electronic check,Fiber optic,Yes,Yes,No
+997,35,Female,64,92.67,2587.12,One year,Mailed check,Fiber optic,No,No,Yes
+998,49,Female,3,97.39,440.11,Month-to-month,Electronic check,DSL,Yes,Yes,Yes
+999,64,Male,63,55.26,6269.61,Month-to-month,Credit card,No,Yes,No,Yes
+1000,66,Female,9,102.48,3246.0,One year,Mailed check,DSL,No,Yes,No
